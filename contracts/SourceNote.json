@@ -1,0 +1,67 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "SourceNote",
+  "group": "data",
+  "agent": true,
+  "purpose": {
+    "es": "De dónde salen las cifras y de cuándo son.",
+    "en": "Where the figures come from and when."
+  },
+  "props": {
+    "source": {
+      "type": "text",
+      "required": true,
+      "description": {
+        "es": "El sistema o el informe.",
+        "en": "The system or report."
+      }
+    },
+    "period": {
+      "type": "text",
+      "description": {
+        "es": "Qué días cubre.",
+        "en": "Which days it covers."
+      }
+    },
+    "updatedAt": {
+      "type": "value",
+      "description": {
+        "es": "La última actualización.",
+        "en": "The last update."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Siempre que una respuesta muestre cifras.",
+        "en": "Whenever an answer shows figures."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para explicar la respuesta.",
+          "en": "To explain the answer."
+        },
+        "instead": "Text"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Es texto corriente, no un tooltip.",
+      "en": "It is plain text, not a tooltip."
+    }
+  ],
+  "example": {
+    "source": {
+      "es": "Registro de viajes",
+      "en": "Trip log"
+    },
+    "period": {
+      "es": "14 al 20 de diciembre",
+      "en": "December 14 to 20"
+    }
+  }
+}

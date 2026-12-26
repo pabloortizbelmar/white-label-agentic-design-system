@@ -1,0 +1,35 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Divider",
+  "group": "layout",
+  "agent": true,
+  "purpose": {
+    "es": "Una línea entre dos temas que se siguen.",
+    "en": "A line between two consecutive topics."
+  },
+  "a2ui": "Divider",
+  "props": {},
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando el espacio solo no alcanza para separar.",
+        "en": "When space alone does not separate enough."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Entre todas las piezas de una lista.",
+          "en": "Between every piece of a list."
+        },
+        "instead": "Column"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Decorativa: no se anuncia.",
+      "en": "Decorative: not announced."
+    }
+  ]
+}

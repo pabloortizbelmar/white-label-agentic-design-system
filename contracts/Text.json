@@ -1,0 +1,64 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Text",
+  "group": "content",
+  "agent": true,
+  "purpose": {
+    "es": "Título, explicación o nota.",
+    "en": "A title, an explanation or a note."
+  },
+  "a2ui": "Text",
+  "props": {
+    "text": {
+      "type": "text",
+      "required": true,
+      "description": {
+        "es": "Lo que se lee.",
+        "en": "What is read."
+      }
+    },
+    "variant": {
+      "type": "enum",
+      "values": [
+        "title",
+        "subtitle",
+        "body",
+        "caption"
+      ],
+      "default": "body",
+      "description": {
+        "es": "El papel del texto, no su tamaño.",
+        "en": "The role of the text, not its size."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Para responder con palabras antes de mostrar datos.",
+        "en": "To answer in words before showing data."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para una cifra que hay que mirar primero.",
+          "en": "For a figure that must be seen first."
+        },
+        "instead": "MetricCard"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "title y subtitle son encabezados reales.",
+      "en": "title and subtitle are real headings."
+    }
+  ],
+  "example": {
+    "text": {
+      "es": "Las estaciones del centro se vacían antes de las nueve.",
+      "en": "The downtown stations run empty before nine."
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "TaskList",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Las tareas del agente: las hechas y las que faltan.",
+    "en": "The agent’s tasks: the ones done and the ones left."
+  },
+  "props": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "El nombre de la lista.",
+        "en": "The name of the list."
+      }
+    },
+    "tasks": {
+      "type": "list",
+      "ts": "{ id: string; text: string; status: 'pending' | 'running' | 'done' | 'error' }[]",
+      "required": true,
+      "description": {
+        "es": "Las tareas. Se pueden sumar mientras trabaja.",
+        "en": "The tasks. More can be added while it works."
+      }
+    }
+  },
+  "states": [
+    "running",
+    "done",
+    "error"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando aparecen tareas nuevas a medida que el agente avanza.",
+        "en": "When new tasks show up as the agent moves on."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Cuando el orden importa y se conoce desde el inicio.",
+          "en": "When the order matters and is known from the start."
+        },
+        "instead": "Plan"
+      },
+      {
+        "when": {
+          "es": "Para que la persona marque opciones.",
+          "en": "For the person to tick options."
+        },
+        "instead": "Checkbox"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "El estado de cada tarea va escrito, no solo dibujado.",
+      "en": "The status of each task is written, not only drawn."
+    }
+  ],
+  "example": {
+    "title": {
+      "es": "Tareas",
+      "en": "Tasks"
+    }
+  }
+}

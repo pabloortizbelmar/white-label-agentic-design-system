@@ -1,0 +1,69 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "DataTable",
+  "group": "data",
+  "agent": true,
+  "purpose": {
+    "es": "Filas para comparar con exactitud.",
+    "en": "Rows to compare exactly."
+  },
+  "props": {
+    "caption": {
+      "type": "text",
+      "required": true,
+      "description": {
+        "es": "Qué muestra la tabla.",
+        "en": "What the table shows."
+      }
+    },
+    "columns": {
+      "type": "columns",
+      "required": true,
+      "description": {
+        "es": "Clave, texto y formato de cada columna.",
+        "en": "Key, text and format of each column."
+      }
+    },
+    "rows": {
+      "type": "rows",
+      "required": true,
+      "description": {
+        "es": "Las filas.",
+        "en": "The rows."
+      }
+    }
+  },
+  "states": [
+    "data",
+    "empty"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando la persona va a buscar un dato puntual.",
+        "en": "When someone will look for a specific value."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Con una sola fila.",
+          "en": "With a single row."
+        },
+        "instead": "KpiStrip"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Se desplaza dentro de su marco, también con teclado.",
+      "en": "Scrolls inside its frame, keyboard included."
+    }
+  ],
+  "example": {
+    "caption": {
+      "es": "Estaciones con menos bicicletas",
+      "en": "Stations with the fewest bikes"
+    }
+  }
+}

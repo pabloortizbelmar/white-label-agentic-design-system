@@ -1,0 +1,242 @@
+{
+  "$description": "Roles. Cada uno apunta a un primitivo, en claro y en oscuro. Los componentes usan solo estos nombres.",
+  "color": {
+    "$type": "color",
+    "surface": {
+      "page": {
+        "$value": "{color.neutral.50}",
+        "$description": "Fondo de la página",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.neutral.950}"
+          }
+        }
+      },
+      "card": {
+        "$value": "{color.neutral.0}",
+        "$description": "Tarjeta y paneles",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.neutral.900}"
+          }
+        }
+      },
+      "soft": {
+        "$value": "{color.neutral.100}",
+        "$description": "Burbuja de la persona, campo y zonas suaves",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.neutral.800}"
+          }
+        }
+      }
+    },
+    "text": {
+      "primary": {
+        "$value": "{color.neutral.900}",
+        "$description": "Texto principal",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.neutral.50}"
+          }
+        }
+      },
+      "secondary": {
+        "$value": "{color.neutral.600}",
+        "$description": "Texto de apoyo",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.neutral.300}"
+          }
+        }
+      },
+      "on-brand": {
+        "$value": "{color.neutral.0}",
+        "$description": "Texto sobre el color de marca",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.neutral.950}"
+          }
+        }
+      },
+      "on-danger": {
+        "$value": "{color.neutral.0}",
+        "$description": "Texto sobre el rojo de borrar",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.neutral.950}"
+          }
+        }
+      }
+    },
+    "line": {
+      "soft": {
+        "$value": "{color.neutral.200}",
+        "$description": "Línea que separa; no informa nada por sí sola",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.neutral.700}"
+          }
+        }
+      },
+      "control": {
+        "$value": "{color.neutral.500}",
+        "$description": "Borde de lo que se puede tocar (3:1)",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.neutral.400}"
+          }
+        }
+      }
+    },
+    "brand": {
+      "solid": {
+        "$value": "{color.brand.700}",
+        "$description": "Acción principal y serie de los gráficos",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.brand.300}"
+          }
+        }
+      },
+      "hover": {
+        "$value": "{color.brand.800}",
+        "$description": "Acción principal al pasar por encima",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.brand.200}"
+          }
+        }
+      },
+      "soft": {
+        "$value": "{color.brand.100}",
+        "$description": "Fondo de lo elegido",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.brand.900}"
+          }
+        }
+      },
+      "on-soft": {
+        "$value": "{color.brand.800}",
+        "$description": "Texto sobre el fondo de lo elegido",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.brand.200}"
+          }
+        }
+      }
+    },
+    "success": {
+      "text": {
+        "$value": "{color.success.700}",
+        "$description": "Salió bien",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.success.300}"
+          }
+        }
+      },
+      "soft": {
+        "$value": "{color.success.100}",
+        "$description": "Fondo de salió bien",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.success.900}"
+          }
+        }
+      }
+    },
+    "warning": {
+      "text": {
+        "$value": "{color.warning.700}",
+        "$description": "Requiere atención",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.warning.300}"
+          }
+        }
+      },
+      "soft": {
+        "$value": "{color.warning.100}",
+        "$description": "Fondo de requiere atención",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.warning.900}"
+          }
+        }
+      }
+    },
+    "error": {
+      "text": {
+        "$value": "{color.error.700}",
+        "$description": "Falló, o borra algo",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.error.300}"
+          }
+        }
+      },
+      "soft": {
+        "$value": "{color.error.100}",
+        "$description": "Fondo de falló",
+        "$extensions": {
+          "mode": {
+            "dark": "{color.error.900}"
+          }
+        }
+      }
+    },
+    "focus": {
+      "$value": "{color.brand.600}",
+      "$description": "Anillo de foco",
+      "$extensions": {
+        "mode": {
+          "dark": "{color.brand.300}"
+        }
+      }
+    }
+  },
+  "motion": {
+    "feedback": {
+      "$type": "transition",
+      "$value": {
+        "duration": "{duration.120}",
+        "timingFunction": "{ease.out}"
+      },
+      "$description": "Respuesta a un toque"
+    },
+    "enter": {
+      "$type": "transition",
+      "$value": {
+        "duration": "{duration.240}",
+        "timingFunction": "{ease.out}"
+      },
+      "$description": "Algo nuevo entra"
+    },
+    "exit": {
+      "$type": "transition",
+      "$value": {
+        "duration": "{duration.160}",
+        "timingFunction": "{ease.in}"
+      },
+      "$description": "Algo se va, más rápido de lo que entró"
+    },
+    "overlay": {
+      "$type": "transition",
+      "$value": {
+        "duration": "{duration.320}",
+        "timingFunction": "{ease.out}"
+      },
+      "$description": "Un diálogo se abre"
+    },
+    "wait": {
+      "$type": "transition",
+      "$value": {
+        "duration": "{duration.1600}",
+        "timingFunction": "{ease.out}"
+      },
+      "$description": "La única onda de espera"
+    }
+  }
+}

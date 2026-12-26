@@ -1,0 +1,93 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "IconButton",
+  "group": "actions",
+  "agent": false,
+  "purpose": {
+    "es": "Una acción conocida, sin texto a la vista.",
+    "en": "A familiar action with no visible text."
+  },
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "El nombre que se anuncia.",
+        "en": "The name that is announced."
+      }
+    },
+    "icon": {
+      "type": "icon",
+      "required": true,
+      "description": {
+        "es": "El dibujo.",
+        "en": "The drawing."
+      }
+    },
+    "size": {
+      "type": "enum",
+      "values": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "default": "md",
+      "description": {
+        "es": "36, 44 o 52 px.",
+        "en": "36, 44 or 52 px."
+      }
+    },
+    "disabled": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "No disponible.",
+        "en": "Not available."
+      }
+    },
+    "onClick": {
+      "type": "callback",
+      "ts": "() => void",
+      "description": {
+        "es": "Qué pasa al apretarlo.",
+        "en": "What happens when pressed."
+      }
+    }
+  },
+  "states": [
+    "default",
+    "hover",
+    "focus",
+    "disabled"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Para cerrar, quitar o buscar, donde el dibujo basta.",
+        "en": "To close, remove or search, where the drawing is enough."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Cuando alguien podría dudar qué hace.",
+          "en": "When someone might wonder what it does."
+        },
+        "instead": "Button"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "El nombre es obligatorio.",
+      "en": "The name is mandatory."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Cerrar",
+      "en": "Close"
+    },
+    "icon": "close"
+  }
+}

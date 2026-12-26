@@ -1,0 +1,64 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "StatusTag",
+  "group": "content",
+  "agent": true,
+  "purpose": {
+    "es": "El estado de una cosa, en una palabra.",
+    "en": "The state of one thing, in a word."
+  },
+  "props": {
+    "label": {
+      "type": "text",
+      "required": true,
+      "description": {
+        "es": "El estado, escrito.",
+        "en": "The state, in words."
+      }
+    },
+    "tone": {
+      "type": "enum",
+      "values": [
+        "neutral",
+        "success",
+        "warning",
+        "error"
+      ],
+      "default": "neutral",
+      "description": {
+        "es": "Lo normal va en neutral.",
+        "en": "Normal goes in neutral."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando el estado cambia lo que alguien debe hacer.",
+        "en": "When the state changes what someone should do."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para contar o filtrar.",
+          "en": "To count or filter."
+        },
+        "instead": "Selector"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "El color nunca va solo: siempre hay palabra.",
+      "en": "Color never stands alone: there is always a word."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Casi vacía",
+      "en": "Almost empty"
+    },
+    "tone": "warning"
+  }
+}

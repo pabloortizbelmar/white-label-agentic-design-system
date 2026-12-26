@@ -1,0 +1,59 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Followups",
+  "group": "conversation",
+  "agent": true,
+  "purpose": {
+    "es": "Hasta tres preguntas para seguir.",
+    "en": "Up to three questions to go on."
+  },
+  "props": {
+    "items": {
+      "type": "texts",
+      "required": true,
+      "max": 3,
+      "description": {
+        "es": "Preguntas cortas, escritas como las diría la persona.",
+        "en": "Short questions, worded the way the person would."
+      }
+    },
+    "onSelect": {
+      "type": "callback",
+      "ts": "(text: string) => void",
+      "only": "react",
+      "description": {
+        "es": "Recibe la pregunta elegida.",
+        "en": "Receives the chosen question."
+      }
+    }
+  },
+  "composition": {
+    "allowedParents": [
+      "Column",
+      "Surface"
+    ]
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Al final de una respuesta, si hay un paso natural.",
+        "en": "At the end of an answer, if there is a natural next step."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para una acción que cambia datos.",
+          "en": "For an action that changes data."
+        },
+        "instead": "Proposal"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Son botones dentro de una lista con nombre.",
+      "en": "They are buttons inside a named list."
+    }
+  ]
+}

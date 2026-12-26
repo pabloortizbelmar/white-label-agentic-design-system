@@ -1,0 +1,136 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Button",
+  "group": "actions",
+  "agent": true,
+  "purpose": {
+    "es": "Hace algo, y dice qué.",
+    "en": "Does something, and says what."
+  },
+  "a2ui": "Button",
+  "props": {
+    "label": {
+      "type": "text",
+      "required": true,
+      "description": {
+        "es": "Verbo y objeto.",
+        "en": "Verb and object."
+      }
+    },
+    "variant": {
+      "type": "enum",
+      "values": [
+        "primary",
+        "secondary",
+        "ghost",
+        "danger"
+      ],
+      "default": "primary",
+      "description": {
+        "es": "Un solo primary por vista.",
+        "en": "One primary per view."
+      }
+    },
+    "size": {
+      "type": "enum",
+      "values": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "default": "md",
+      "only": "react",
+      "description": {
+        "es": "36, 44 o 52 px de alto.",
+        "en": "36, 44 or 52 px tall."
+      }
+    },
+    "iconStart": {
+      "type": "icon",
+      "only": "react",
+      "description": {
+        "es": "Dibujo antes del texto.",
+        "en": "Drawing before the text."
+      }
+    },
+    "busy": {
+      "type": "boolean",
+      "default": false,
+      "only": "react",
+      "description": {
+        "es": "Trabajando: no acepta otro toque.",
+        "en": "Working: takes no other press."
+      }
+    },
+    "disabled": {
+      "type": "boolean",
+      "default": false,
+      "only": "react",
+      "description": {
+        "es": "Con el motivo escrito al lado.",
+        "en": "With the reason written next to it."
+      }
+    },
+    "action": {
+      "type": "action",
+      "required": true,
+      "only": "agent",
+      "description": {
+        "es": "Una acción de la lista cerrada.",
+        "en": "An action from the closed list."
+      }
+    },
+    "onClick": {
+      "type": "callback",
+      "ts": "() => void",
+      "only": "react",
+      "description": {
+        "es": "Qué pasa al apretarlo.",
+        "en": "What happens when pressed."
+      }
+    }
+  },
+  "states": [
+    "default",
+    "hover",
+    "focus",
+    "busy",
+    "disabled"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Para una acción que la persona entiende sin leer nada más.",
+        "en": "For an action people understand without reading anything else."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para cambiar datos desde una respuesta del agente.",
+          "en": "To change data from an agent answer."
+        },
+        "instead": "Proposal"
+      },
+      {
+        "when": {
+          "es": "Para ir a otra página.",
+          "en": "To go to another page."
+        },
+        "instead": "Link"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Mientras trabaja sigue enfocable y lo anuncia.",
+      "en": "Stays focusable while working, and announces it."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Guardar cambios",
+      "en": "Save changes"
+    }
+  }
+}

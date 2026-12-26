@@ -1,0 +1,108 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Chart",
+  "group": "data",
+  "agent": true,
+  "purpose": {
+    "es": "Una serie: cómo evoluciona o cómo se compara.",
+    "en": "One series: how it changes or how it compares."
+  },
+  "props": {
+    "title": {
+      "type": "text",
+      "required": true,
+      "description": {
+        "es": "Qué se está mirando.",
+        "en": "What you are looking at."
+      }
+    },
+    "kind": {
+      "type": "enum",
+      "values": [
+        "line",
+        "bar"
+      ],
+      "required": true,
+      "description": {
+        "es": "line para tiempo; bar para comparar.",
+        "en": "line for time; bar to compare."
+      }
+    },
+    "data": {
+      "type": "rows",
+      "required": true,
+      "description": {
+        "es": "Las filas.",
+        "en": "The rows."
+      }
+    },
+    "xKey": {
+      "type": "key",
+      "required": true,
+      "description": {
+        "es": "La columna de las categorías.",
+        "en": "The category column."
+      }
+    },
+    "yKey": {
+      "type": "key",
+      "required": true,
+      "description": {
+        "es": "La columna de las cifras.",
+        "en": "The figures column."
+      }
+    },
+    "summary": {
+      "type": "text",
+      "required": true,
+      "description": {
+        "es": "La conclusión, en una frase.",
+        "en": "The takeaway, in one sentence."
+      }
+    }
+  },
+  "states": [
+    "data",
+    "empty"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando la forma dice más que las cifras.",
+        "en": "When the shape says more than the figures."
+      },
+      {
+        "es": "Para comparar partes de un total, con barras: la longitud se compara mejor que el ángulo.",
+        "en": "To compare parts of a whole, as bars: length compares better than angle."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Cuando hace falta el dato exacto.",
+          "en": "When the exact value matters."
+        },
+        "instead": "DataTable"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Trae la misma información en tabla, a un toque.",
+      "en": "Carries the same information as a table, one press away."
+    }
+  ],
+  "example": {
+    "title": {
+      "es": "Viajes por día",
+      "en": "Trips per day"
+    },
+    "kind": "line",
+    "xKey": "label",
+    "yKey": "value",
+    "summary": {
+      "es": "El sábado fue el día con más viajes.",
+      "en": "Saturday had the most trips."
+    }
+  }
+}

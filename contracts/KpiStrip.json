@@ -1,0 +1,48 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "KpiStrip",
+  "group": "data",
+  "agent": true,
+  "purpose": {
+    "es": "De dos a cuatro cifras que se leen juntas.",
+    "en": "Two to four figures read together."
+  },
+  "props": {
+    "children": {
+      "type": "children",
+      "required": true,
+      "description": {
+        "es": "Solo MetricCard.",
+        "en": "MetricCard only."
+      }
+    }
+  },
+  "composition": {
+    "allowedChildren": [
+      "MetricCard"
+    ]
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Para «¿cómo vamos?».",
+        "en": "For “how are we doing?”."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Con cinco cifras o más.",
+          "en": "With five figures or more."
+        },
+        "instead": "DataTable"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Es una lista: el lector dice cuántas hay.",
+      "en": "It is a list: readers say how many there are."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "CitedText",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Una respuesta donde cada afirmación muestra de dónde sale.",
+    "en": "An answer where each claim shows where it comes from."
+  },
+  "props": {
+    "parts": {
+      "type": "list",
+      "ts": "{ text: string; cite?: string[] }[]",
+      "required": true,
+      "description": {
+        "es": "El texto por partes; `cite` lleva los id de sus fuentes.",
+        "en": "The text in parts; `cite` holds the ids of its sources."
+      }
+    },
+    "sources": {
+      "type": "list",
+      "ts": "{ id: string; title: string; url?: string; snippet?: string }[]",
+      "required": true,
+      "description": {
+        "es": "Las fuentes, en el orden en que se numeran.",
+        "en": "The sources, in the order they are numbered."
+      }
+    }
+  },
+  "states": [
+    "open"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando la persona va a decidir con la respuesta y necesita comprobarla.",
+        "en": "When the person will decide with the answer and needs to check it."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Cuando todo sale de una sola fuente.",
+          "en": "When everything comes from a single source."
+        },
+        "instead": "SourceNote"
+      },
+      {
+        "when": {
+          "es": "Para listar fuentes sin unirlas a una frase.",
+          "en": "To list sources without tying them to a sentence."
+        },
+        "instead": "SourceList"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Cada número es un botón que dice el nombre de su fuente.",
+      "en": "Each number is a button that says the name of its source."
+    },
+    {
+      "es": "Una cita sin fuente conocida no se dibuja.",
+      "en": "A citation with no known source is not drawn."
+    }
+  ]
+}

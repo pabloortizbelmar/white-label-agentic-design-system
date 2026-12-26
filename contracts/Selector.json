@@ -1,0 +1,96 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Selector",
+  "group": "input",
+  "agent": false,
+  "purpose": {
+    "es": "Elegir una opción entre pocas.",
+    "en": "Choose one of a few options."
+  },
+  "a2ui": "ChoicePicker",
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "Qué se elige.",
+        "en": "What is being chosen."
+      }
+    },
+    "options": {
+      "type": "list",
+      "ts": "{ value: string; label: string }[]",
+      "required": true,
+      "description": {
+        "es": "Valor y texto de cada opción.",
+        "en": "Value and text of each option."
+      }
+    },
+    "value": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "La elegida.",
+        "en": "The chosen one."
+      }
+    },
+    "onChange": {
+      "type": "callback",
+      "ts": "(value: string) => void",
+      "required": true,
+      "description": {
+        "es": "Recibe el valor elegido.",
+        "en": "Receives the chosen value."
+      }
+    },
+    "variant": {
+      "type": "enum",
+      "values": [
+        "segmented",
+        "menu"
+      ],
+      "default": "segmented",
+      "description": {
+        "es": "segmented hasta cuatro; menu con más.",
+        "en": "segmented up to four; menu beyond."
+      }
+    },
+    "hideLabel": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "Esconde la etiqueta a la vista, no al lector.",
+        "en": "Hides the label visually, not from readers."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando ver las opciones ayuda a decidir.",
+        "en": "When seeing the options helps decide."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para prender o apagar algo.",
+          "en": "To turn something on or off."
+        },
+        "instead": "Checkbox"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "segmented son radios reales: flechas para moverse.",
+      "en": "segmented is made of real radios: arrows to move."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Periodo",
+      "en": "Period"
+    }
+  }
+}

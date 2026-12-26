@@ -1,0 +1,84 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Plan",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Los pasos que el agente va a seguir y por dónde va.",
+    "en": "The steps the agent will follow and where it is now."
+  },
+  "props": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "Qué se quiere lograr.",
+        "en": "What it sets out to achieve."
+      }
+    },
+    "steps": {
+      "type": "list",
+      "ts": "{ id: string; title: string; detail?: string; status: 'pending' | 'running' | 'done' | 'error' }[]",
+      "required": true,
+      "description": {
+        "es": "Los pasos, en orden, con su estado real.",
+        "en": "The steps, in order, with their real status."
+      }
+    },
+    "drafting": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "El plan todavía se está escribiendo.",
+        "en": "The plan is still being written."
+      }
+    }
+  },
+  "states": [
+    "drafting",
+    "running",
+    "done",
+    "error",
+    "open"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando el trabajo tiene varios pasos con nombre y conviene verlos antes de empezar.",
+        "en": "When the work has several named steps and it helps to see them before starting."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para tareas sueltas que se suman sobre la marcha.",
+          "en": "For loose tasks that are added along the way."
+        },
+        "instead": "TaskList"
+      },
+      {
+        "when": {
+          "es": "Para pedir permiso de cambiar datos.",
+          "en": "To ask permission to change data."
+        },
+        "instead": "Proposal"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "El estado de cada paso va escrito, no solo dibujado.",
+      "en": "The status of each step is written, not only drawn."
+    },
+    {
+      "es": "Se pliega solo al terminar, salvo que ya lo hayas tocado.",
+      "en": "Folds itself when done, unless you have already touched it."
+    }
+  ],
+  "example": {
+    "title": {
+      "es": "Repartir bicicletas para la mañana",
+      "en": "Spread bikes for the morning"
+    }
+  }
+}

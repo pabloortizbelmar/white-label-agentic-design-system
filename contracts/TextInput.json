@@ -1,0 +1,135 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "TextInput",
+  "group": "input",
+  "agent": false,
+  "purpose": {
+    "es": "Una respuesta corta, escrita.",
+    "en": "A short written answer."
+  },
+  "a2ui": "TextField",
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "Qué se pide.",
+        "en": "What is asked."
+      }
+    },
+    "value": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "El texto actual.",
+        "en": "The current text."
+      }
+    },
+    "onChange": {
+      "type": "callback",
+      "ts": "(value: string) => void",
+      "required": true,
+      "description": {
+        "es": "Recibe el texto nuevo.",
+        "en": "Receives the new text."
+      }
+    },
+    "type": {
+      "type": "enum",
+      "values": [
+        "text",
+        "email",
+        "search",
+        "number"
+      ],
+      "default": "text",
+      "description": {
+        "es": "Elige el teclado del teléfono.",
+        "en": "Chooses the phone keyboard."
+      }
+    },
+    "placeholder": {
+      "type": "string",
+      "description": {
+        "es": "Un ejemplo, nunca la etiqueta.",
+        "en": "An example, never the label."
+      }
+    },
+    "hint": {
+      "type": "string",
+      "description": {
+        "es": "Ayuda antes de escribir.",
+        "en": "Help before typing."
+      }
+    },
+    "error": {
+      "type": "string",
+      "description": {
+        "es": "Qué corregir.",
+        "en": "What to fix."
+      }
+    },
+    "required": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "Hay que llenarlo.",
+        "en": "Must be filled in."
+      }
+    },
+    "disabled": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "No disponible.",
+        "en": "Not available."
+      }
+    }
+  },
+  "states": [
+    "default",
+    "focus",
+    "error",
+    "disabled"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Para un dato que solo la persona conoce.",
+        "en": "For something only the person knows."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Con seis opciones o menos.",
+          "en": "With six options or fewer."
+        },
+        "instead": "Selector"
+      },
+      {
+        "when": {
+          "es": "Para conversar con el agente.",
+          "en": "To talk to the agent."
+        },
+        "instead": "Composer"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "La etiqueta siempre está a la vista; el error se une al campo.",
+      "en": "The label is always visible; the error is tied to the field."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Nombre de la estación",
+      "en": "Station name"
+    },
+    "placeholder": {
+      "es": "Estación Mercado",
+      "en": "Market station"
+    }
+  }
+}

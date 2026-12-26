@@ -1,0 +1,95 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "TextLoading",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Una espera corta que dice en qué etapa va.",
+    "en": "A short wait that says which stage it is at."
+  },
+  "props": {
+    "label": {
+      "type": "text",
+      "required": true,
+      "description": {
+        "es": "Qué se espera, para el lector de pantalla. No cambia.",
+        "en": "What is being waited for, for screen readers. It does not change."
+      }
+    },
+    "texts": {
+      "type": "texts",
+      "required": true,
+      "description": {
+        "es": "Las etapas reales, en orden.",
+        "en": "The real stages, in order."
+      }
+    },
+    "current": {
+      "type": "number",
+      "description": {
+        "es": "La etapa en curso, desde 0, según los eventos de la app. Sin ella, avanza sola hasta la última.",
+        "en": "The stage in progress, from 0, following the app’s events. Without it, it moves on its own up to the last one."
+      }
+    },
+    "interval": {
+      "type": "number",
+      "default": 1600,
+      "description": {
+        "es": "Milisegundos entre etapas cuando avanza sola.",
+        "en": "Milliseconds between stages when it moves on its own."
+      }
+    },
+    "showElapsed": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "Muestra los segundos que lleva.",
+        "en": "Shows the seconds so far."
+      }
+    }
+  },
+  "states": [
+    "running"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando la espera es corta y sus etapas se pueden nombrar.",
+        "en": "When the wait is short and its stages can be named."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Cuando la persona necesita revisar cada paso.",
+          "en": "When the person needs to review each step."
+        },
+        "instead": "Reasoning"
+      },
+      {
+        "when": {
+          "es": "Cuando no hay etapas que nombrar.",
+          "en": "When there are no stages to name."
+        },
+        "instead": "ThinkingIndicator"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "El lector de pantalla oye una sola frase, no cada cambio de etapa.",
+      "en": "Screen readers hear a single phrase, not every change of stage."
+    },
+    {
+      "es": "El texto se lee completo en todo momento: la onda solo cambia su tono.",
+      "en": "The text is readable at all times: the wave only changes its tone."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Preparando la respuesta",
+      "en": "Preparing the answer"
+    },
+    "showElapsed": true
+  }
+}

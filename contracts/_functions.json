@@ -1,0 +1,14 @@
+{
+  "formatNumber": {
+    "purpose": { "es": "Una cifra con separador de miles.", "en": "A figure with thousands separators." },
+    "args": { "decimals": { "type": "integer", "minimum": 0, "maximum": 2 } }
+  },
+  "formatPercent": {
+    "purpose": { "es": "Un porcentaje. Recibe 8 para 8 %.", "en": "A percentage. Takes 8 for 8%." },
+    "args": { "sign": { "type": "boolean" } }
+  },
+  "formatDate": {
+    "purpose": { "es": "Una fecha escrita, desde AAAA-MM-DD.", "en": "A written date, from YYYY-MM-DD." },
+    "args": {}
+  }
+}

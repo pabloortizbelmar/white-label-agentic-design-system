@@ -1,0 +1,97 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "MetricCard",
+  "group": "data",
+  "agent": true,
+  "purpose": {
+    "es": "Una cifra con su unidad y contra qué se compara.",
+    "en": "One figure with its unit and what it is compared to."
+  },
+  "props": {
+    "label": {
+      "type": "text",
+      "required": true,
+      "description": {
+        "es": "Qué mide, con su unidad.",
+        "en": "What it measures, with its unit."
+      }
+    },
+    "value": {
+      "type": "value",
+      "required": true,
+      "description": {
+        "es": "La cifra, ya con formato.",
+        "en": "The figure, already formatted."
+      }
+    },
+    "delta": {
+      "type": "value",
+      "description": {
+        "es": "El cambio.",
+        "en": "The change."
+      }
+    },
+    "comparison": {
+      "type": "text",
+      "description": {
+        "es": "Contra qué se compara.",
+        "en": "What it is compared to."
+      }
+    },
+    "tone": {
+      "type": "enum",
+      "values": [
+        "neutral",
+        "success",
+        "error"
+      ],
+      "default": "neutral",
+      "description": {
+        "es": "Si el cambio es bueno o malo.",
+        "en": "Whether the change is good or bad."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando una sola cifra responde la pregunta.",
+        "en": "When a single figure answers the question."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para ver cómo cambió en el tiempo.",
+          "en": "To see how it changed over time."
+        },
+        "instead": "Chart"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "La cifra y su etiqueta se leen juntas.",
+      "en": "The figure and its label are read together."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Viajes",
+      "en": "Trips"
+    },
+    "value": {
+      "es": "4.820",
+      "en": "4,820"
+    },
+    "delta": {
+      "es": "+8 %",
+      "en": "+8%"
+    },
+    "comparison": {
+      "es": "frente a la semana pasada",
+      "en": "vs. last week"
+    },
+    "tone": "success"
+  }
+}

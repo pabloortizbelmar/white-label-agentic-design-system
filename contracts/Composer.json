@@ -1,0 +1,87 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Composer",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "El campo donde se le escribe al agente.",
+    "en": "The field where people write to the agent."
+  },
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "El nombre del campo.",
+        "en": "The name of the field."
+      }
+    },
+    "ideas": {
+      "type": "list",
+      "ts": "string[]",
+      "description": {
+        "es": "Ejemplos que rotan mientras está vacío.",
+        "en": "Examples that rotate while it is empty."
+      }
+    },
+    "busy": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "El agente trabaja: el botón detiene.",
+        "en": "The agent is working: the button stops it."
+      }
+    },
+    "onSend": {
+      "type": "callback",
+      "ts": "(text: string) => void",
+      "required": true,
+      "description": {
+        "es": "Recibe lo escrito.",
+        "en": "Receives the text."
+      }
+    },
+    "onStop": {
+      "type": "callback",
+      "ts": "() => void",
+      "description": {
+        "es": "Detiene la respuesta.",
+        "en": "Stops the answer."
+      }
+    }
+  },
+  "states": [
+    "empty",
+    "typing",
+    "busy"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Uno por conversación, siempre en el mismo lugar.",
+        "en": "One per conversation, always in the same place."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para pedir un dato con forma fija.",
+          "en": "To ask for a value with a fixed shape."
+        },
+        "instead": "TextInput"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Enter envía, Mayús+Enter baja de línea, y las ideas se detienen al enfocarlo. Al enviar o detener, el foco vuelve al campo.",
+      "en": "Enter sends, Shift+Enter breaks the line, and ideas stop on focus. After sending or stopping, focus returns to the field."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Pregúntale al agente",
+      "en": "Ask the agent"
+    }
+  }
+}

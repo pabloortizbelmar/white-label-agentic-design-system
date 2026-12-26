@@ -1,0 +1,49 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Skeleton",
+  "group": "feedback",
+  "agent": false,
+  "purpose": {
+    "es": "Guarda el lugar de lo que está cargando.",
+    "en": "Holds the place of what is loading."
+  },
+  "props": {
+    "shape": {
+      "type": "enum",
+      "values": [
+        "text",
+        "card",
+        "chart",
+        "table"
+      ],
+      "default": "text",
+      "description": {
+        "es": "La forma de lo que viene.",
+        "en": "The shape of what is coming."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando ya se sabe qué forma tendrá el contenido.",
+        "en": "When the shape of the content is already known."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Mientras el agente decide qué mostrar.",
+          "en": "While the agent decides what to show."
+        },
+        "instead": "ThinkingIndicator"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Está quieto y se anuncia una vez como «cargando».",
+      "en": "It stays still and is announced once as “loading”."
+    }
+  ]
+}

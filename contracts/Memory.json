@@ -1,0 +1,79 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Memory",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Lo que el agente recuerda de ti, para corregirlo u olvidarlo.",
+    "en": "What the agent remembers about you, to correct it or forget it."
+  },
+  "props": {
+    "items": {
+      "type": "list",
+      "ts": "{ id: string; text: string; source?: string; forgotten?: boolean }[]",
+      "required": true,
+      "description": {
+        "es": "Los recuerdos. Con `forgotten` se ve tachado y se puede deshacer.",
+        "en": "The memories. With `forgotten` it shows crossed out and can be undone."
+      }
+    },
+    "onEdit": {
+      "type": "callback",
+      "ts": "(id: string, text: string) => void",
+      "only": "react",
+      "required": true,
+      "description": {
+        "es": "Guarda el texto corregido.",
+        "en": "Saves the corrected text."
+      }
+    },
+    "onForget": {
+      "type": "callback",
+      "ts": "(id: string) => void",
+      "only": "react",
+      "required": true,
+      "description": {
+        "es": "Olvida un recuerdo.",
+        "en": "Forgets a memory."
+      }
+    },
+    "onUndo": {
+      "type": "callback",
+      "ts": "(id: string) => void",
+      "only": "react",
+      "required": true,
+      "description": {
+        "es": "Recupera un recuerdo olvidado.",
+        "en": "Brings back a forgotten memory."
+      }
+    }
+  },
+  "states": [
+    "editing",
+    "forgotten",
+    "empty"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando el agente guarda datos entre conversaciones.",
+        "en": "When the agent keeps data between conversations."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para mostrar de dónde sale una respuesta.",
+          "en": "To show where an answer comes from."
+        },
+        "instead": "SourceList"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Olvidar se puede deshacer, y el foco pasa a ese botón.",
+      "en": "Forgetting can be undone, and focus moves to that button."
+    }
+  ]
+}

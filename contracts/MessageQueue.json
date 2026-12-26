@@ -1,0 +1,92 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "MessageQueue",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Lo que escribiste mientras el agente trabajaba, a la espera de su turno.",
+    "en": "What you wrote while the agent was working, waiting for its turn."
+  },
+  "props": {
+    "messages": {
+      "type": "list",
+      "ts": "{ id: string; text: string }[]",
+      "required": true,
+      "description": {
+        "es": "Los mensajes, en el orden en que se enviarán.",
+        "en": "The messages, in the order they will be sent."
+      }
+    },
+    "onRemove": {
+      "type": "callback",
+      "ts": "(id: string) => void",
+      "only": "react",
+      "required": true,
+      "description": {
+        "es": "Quita un mensaje.",
+        "en": "Removes a message."
+      }
+    },
+    "onEdit": {
+      "type": "callback",
+      "ts": "(id: string, text: string) => void",
+      "only": "react",
+      "description": {
+        "es": "Guarda el texto corregido.",
+        "en": "Saves the corrected text."
+      }
+    },
+    "onMoveUp": {
+      "type": "callback",
+      "ts": "(id: string) => void",
+      "only": "react",
+      "description": {
+        "es": "Sube un mensaje un lugar.",
+        "en": "Moves a message one place up."
+      }
+    },
+    "onSendNow": {
+      "type": "callback",
+      "ts": "(id: string) => void",
+      "only": "react",
+      "description": {
+        "es": "Detiene lo actual y envía este mensaje.",
+        "en": "Stops the current work and sends this message."
+      }
+    }
+  },
+  "states": [
+    "editing"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando la persona puede seguir escribiendo mientras el agente responde.",
+        "en": "When the person can keep writing while the agent answers."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para sugerir preguntas.",
+          "en": "To suggest questions."
+        },
+        "instead": "Followups"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Al quitar o enviar un mensaje, el foco vuelve al título de la cola.",
+      "en": "When a message is removed or sent, focus goes back to the title of the queue."
+    },
+    {
+      "es": "Con la cola vacía la pieza desaparece: la app lleva el foco al campo de texto.",
+      "en": "With an empty queue the piece disappears: the app moves focus to the text field."
+    },
+    {
+      "es": "Todo se hace con botones, sin arrastrar.",
+      "en": "Everything is done with buttons, no dragging."
+    }
+  ]
+}

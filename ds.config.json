@@ -1,0 +1,7 @@
+{
+  "name": "White label - agentic design system",
+  "version": "1.0.0",
+  "prefix": "wl",
+  "catalogId": "https://example.com/white-label/catalog/v1.json",
+  "language": "en"
+}

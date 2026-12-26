@@ -1,0 +1,86 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Toast",
+  "group": "feedback",
+  "agent": false,
+  "purpose": {
+    "es": "Confirma algo que ya pasó.",
+    "en": "Confirms something that already happened."
+  },
+  "props": {
+    "message": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "Qué pasó.",
+        "en": "What happened."
+      }
+    },
+    "tone": {
+      "type": "enum",
+      "values": [
+        "success",
+        "warning",
+        "error"
+      ],
+      "default": "success",
+      "description": {
+        "es": "El resultado.",
+        "en": "The outcome."
+      }
+    },
+    "actionLabel": {
+      "type": "string",
+      "description": {
+        "es": "Una salida, como deshacer.",
+        "en": "A way back, such as undo."
+      }
+    },
+    "onAction": {
+      "type": "callback",
+      "ts": "() => void",
+      "description": {
+        "es": "Qué hace la salida.",
+        "en": "What the way back does."
+      }
+    },
+    "onClose": {
+      "type": "callback",
+      "ts": "() => void",
+      "required": true,
+      "description": {
+        "es": "Cierra el aviso.",
+        "en": "Closes the notice."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando el resultado no se ve donde está mirando la persona.",
+        "en": "When the result is not visible where the person is looking."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Si hay que decidir algo.",
+          "en": "If something must be decided."
+        },
+        "instead": "Dialog"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "No se va solo si trae una acción.",
+      "en": "Does not leave on its own if it carries an action."
+    }
+  ],
+  "example": {
+    "message": {
+      "es": "Estación guardada",
+      "en": "Station saved"
+    }
+  }
+}

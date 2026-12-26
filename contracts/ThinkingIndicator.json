@@ -1,0 +1,49 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "ThinkingIndicator",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Dice en qué está el agente mientras esperas.",
+    "en": "Says what the agent is doing while you wait."
+  },
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "La etapa real, en una frase corta.",
+        "en": "The real stage, in a short phrase."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Desde que se envía hasta que aparece algo.",
+        "en": "From sending until something appears."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Cuando hay pasos que mostrar.",
+          "en": "When there are steps to show."
+        },
+        "instead": "Reasoning"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Se anuncia una vez por etapa.",
+      "en": "Announced once per stage."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Leyendo los viajes",
+      "en": "Reading the trips"
+    }
+  }
+}

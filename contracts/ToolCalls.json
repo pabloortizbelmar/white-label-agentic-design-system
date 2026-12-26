@@ -1,0 +1,57 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "ToolCalls",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Las consultas que hizo el agente, con su resultado y su tiempo.",
+    "en": "The calls the agent made, with their result and time."
+  },
+  "props": {
+    "calls": {
+      "type": "list",
+      "ts": "{ id: string; label: string; detail?: string; status: 'running' | 'done' | 'error'; result?: string; seconds?: number }[]",
+      "required": true,
+      "description": {
+        "es": "Las consultas reales, en orden. Si una falla, `result` dice qué pasó.",
+        "en": "The real calls, in order. If one fails, `result` says what happened."
+      }
+    }
+  },
+  "states": [
+    "running",
+    "done",
+    "error",
+    "open"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando la persona necesita saber qué sistema se consultó y qué respondió.",
+        "en": "When the person needs to know which system was called and what it answered."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para contar el razonamiento en palabras.",
+          "en": "To tell the reasoning in words."
+        },
+        "instead": "Reasoning"
+      },
+      {
+        "when": {
+          "es": "Cuando falla la respuesta completa.",
+          "en": "When the whole answer fails."
+        },
+        "instead": "ErrorState"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Una consulta con error deja la lista abierta y lo dice con palabras.",
+      "en": "A failed call keeps the list open and says so in words."
+    }
+  ]
+}

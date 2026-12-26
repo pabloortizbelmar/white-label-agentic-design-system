@@ -1,0 +1,75 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "EmptyState",
+  "group": "feedback",
+  "agent": false,
+  "purpose": {
+    "es": "Todavía no hay nada, y qué hacer para que haya.",
+    "en": "Nothing here yet, and how to change that."
+  },
+  "props": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "Qué falta.",
+        "en": "What is missing."
+      }
+    },
+    "detail": {
+      "type": "string",
+      "description": {
+        "es": "Cómo se llena.",
+        "en": "How it fills up."
+      }
+    },
+    "actionLabel": {
+      "type": "string",
+      "description": {
+        "es": "El primer paso.",
+        "en": "The first step."
+      }
+    },
+    "onAction": {
+      "type": "callback",
+      "ts": "() => void",
+      "description": {
+        "es": "Da el primer paso.",
+        "en": "Takes the first step."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "La primera vez, o cuando una búsqueda no trae nada.",
+        "en": "The first time, or when a search returns nothing."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Cuando el valor es cero: cero también es un dato.",
+          "en": "When the value is zero: zero is data too."
+        },
+        "instead": "MetricCard"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Es texto con una acción, no un dibujo mudo.",
+      "en": "It is text with an action, not a silent drawing."
+    }
+  ],
+  "example": {
+    "title": {
+      "es": "Esta estación aún no tiene viajes",
+      "en": "This station has no trips yet"
+    },
+    "detail": {
+      "es": "Aparecerán aquí desde el primer arriendo.",
+      "en": "They will show up here from the first rental."
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Proposal",
+  "group": "conversation",
+  "agent": true,
+  "purpose": {
+    "es": "Un cambio que solo ocurre si la persona lo aprueba.",
+    "en": "A change that only happens if the person approves it."
+  },
+  "props": {
+    "title": {
+      "type": "text",
+      "required": true,
+      "description": {
+        "es": "Qué va a cambiar.",
+        "en": "What will change."
+      }
+    },
+    "reason": {
+      "type": "text",
+      "required": true,
+      "description": {
+        "es": "Por qué se propone.",
+        "en": "Why it is proposed."
+      }
+    },
+    "changes": {
+      "type": "changes",
+      "required": true,
+      "description": {
+        "es": "De uno a cinco cambios, con antes y después. Todos o ninguno.",
+        "en": "One to five changes, with before and after. All or none."
+      }
+    },
+    "proposalId": {
+      "type": "id",
+      "required": true,
+      "description": {
+        "es": "Una propuesta que la app ya registró. Se muestra y se aplica lo registrado.",
+        "en": "A proposal the app already registered. What is shown and applied is that record."
+      }
+    },
+    "applyAction": {
+      "type": "action",
+      "required": true,
+      "only": "agent",
+      "description": {
+        "es": "apply_proposal.",
+        "en": "apply_proposal."
+      }
+    },
+    "dismissAction": {
+      "type": "action",
+      "required": true,
+      "only": "agent",
+      "description": {
+        "es": "dismiss_proposal.",
+        "en": "dismiss_proposal."
+      }
+    },
+    "status": {
+      "type": "enum",
+      "values": [
+        "pending",
+        "applying",
+        "applied",
+        "dismissed",
+        "undone",
+        "error"
+      ],
+      "default": "pending",
+      "only": "react",
+      "description": {
+        "es": "Lo decide la app, nunca el agente.",
+        "en": "Set by the app, never by the agent."
+      }
+    },
+    "onApply": {
+      "type": "callback",
+      "ts": "() => void",
+      "only": "react",
+      "description": {
+        "es": "La persona aprobó.",
+        "en": "The person approved."
+      }
+    },
+    "onDismiss": {
+      "type": "callback",
+      "ts": "() => void",
+      "only": "react",
+      "description": {
+        "es": "La persona dijo ahora no.",
+        "en": "The person said not now."
+      }
+    },
+    "onUndo": {
+      "type": "callback",
+      "ts": "() => void",
+      "only": "react",
+      "description": {
+        "es": "La persona deshace.",
+        "en": "The person undoes it."
+      }
+    }
+  },
+  "composition": {
+    "allowedParents": [
+      "Column",
+      "Surface"
+    ]
+  },
+  "states": [
+    "pending",
+    "applying",
+    "applied",
+    "dismissed",
+    "undone",
+    "error"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Siempre que el agente quiera cambiar un dato.",
+        "en": "Whenever the agent wants to change data."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para algo que no cambia nada.",
+          "en": "For something that changes nothing."
+        },
+        "instead": "Button"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Al resolverse, el resultado se anuncia y el foco no se pierde.",
+      "en": "When resolved, the result is announced and focus is not lost."
+    }
+  ],
+  "example": {
+    "title": {
+      "es": "Mover 12 bicicletas a Mercado",
+      "en": "Move 12 bikes to Market"
+    },
+    "reason": {
+      "es": "Mercado se vacía antes de las nueve y Parque tiene de sobra.",
+      "en": "Market runs empty before nine and Park has plenty."
+    }
+  }
+}

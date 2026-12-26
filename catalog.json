@@ -1,0 +1,659 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/white-label/catalog/v1.json",
+  "catalogId": "https://example.com/white-label/catalog/v1.json",
+  "protocolVersion": "1.0",
+  "title": "White label - agentic design system",
+  "description": "14 / 40",
+  "instructions": "## How to compose\n- Start with one Column as root. Answer first in Text, then the evidence, then how to go on.\n- One idea per surface: at most one Chart and one DataTable.\n- Never put a Card inside a Card.\n\n## Data\n- Never write a figure yourself. Every figure comes from the data model with {\"@path\": \"/…\"} or a format function.\n- Any surface with figures carries a SourceNote.\n- If the data is not there, say so in Text. Do not fill the gap.\n\n## Actions\n- You never change data. Propose it with Proposal; the person approves and the app applies it.\n- Buttons only use the events in ClosedAction.\n\n## Limits\n- Waiting, reasoning, fields and errors belong to the app. Do not ask for them.\n- No colors, sizes or styles: pick a piece and its variant.\n\n## Pick another piece\n- Card → Column: To set a single idea apart.\n- Column → Row: When two pieces are compared at a glance.\n- Divider → Column: Between every piece of a list.\n- Row → KpiStrip: For a row of figures.\n- StatusTag → Selector: To count or filter.\n- Text → MetricCard: For a figure that must be seen first.\n- Button → Proposal: To change data from an agent answer.\n- Button → Link: To go to another page.\n- Chart → DataTable: When the exact value matters.\n- DataTable → KpiStrip: With a single row.\n- KpiStrip → DataTable: With five figures or more.\n- MetricCard → Chart: To see how it changed over time.\n- SourceNote → Text: To explain the answer.\n- Followups → Proposal: For an action that changes data.\n- Proposal → Button: For something that changes nothing.",
+  "components": {
+    "Card": {
+      "type": "object",
+      "description": "Groups what belongs to one topic. When a view holds two or more topics.",
+      "allowedParents": [
+        "Column",
+        "Row"
+      ],
+      "properties": {
+        "component": {
+          "const": "Card"
+        },
+        "title": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "The topic, in a few words."
+        },
+        "children": {
+          "$ref": "common_types.json#/$defs/ChildList",
+          "description": "The pieces inside."
+        }
+      },
+      "required": [
+        "component",
+        "children"
+      ]
+    },
+    "Column": {
+      "type": "object",
+      "description": "Stacks pieces top to bottom, in reading order. For almost any answer: the answer first, the evidence after.",
+      "properties": {
+        "component": {
+          "const": "Column"
+        },
+        "children": {
+          "$ref": "common_types.json#/$defs/ChildList",
+          "description": "The pieces inside."
+        },
+        "spacing": {
+          "type": "string",
+          "enum": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "description": "Space between pieces.",
+          "default": "md"
+        }
+      },
+      "required": [
+        "component",
+        "children"
+      ]
+    },
+    "Divider": {
+      "type": "object",
+      "description": "A line between two consecutive topics. When space alone does not separate enough.",
+      "properties": {
+        "component": {
+          "const": "Divider"
+        }
+      },
+      "required": [
+        "component"
+      ]
+    },
+    "Row": {
+      "type": "object",
+      "description": "Places pieces side by side; on narrow screens it becomes a column. For two or three pieces of equal weight.",
+      "properties": {
+        "component": {
+          "const": "Row"
+        },
+        "children": {
+          "$ref": "common_types.json#/$defs/ChildList",
+          "description": "The pieces inside."
+        },
+        "spacing": {
+          "type": "string",
+          "enum": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "description": "Space between pieces.",
+          "default": "md"
+        }
+      },
+      "required": [
+        "component",
+        "children"
+      ]
+    },
+    "StatusTag": {
+      "type": "object",
+      "description": "The state of one thing, in a word. When the state changes what someone should do.",
+      "properties": {
+        "component": {
+          "const": "StatusTag"
+        },
+        "label": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "The state, in words."
+        },
+        "tone": {
+          "type": "string",
+          "enum": [
+            "neutral",
+            "success",
+            "warning",
+            "error"
+          ],
+          "description": "Normal goes in neutral.",
+          "default": "neutral"
+        }
+      },
+      "required": [
+        "component",
+        "label"
+      ]
+    },
+    "Text": {
+      "type": "object",
+      "description": "A title, an explanation or a note. To answer in words before showing data.",
+      "properties": {
+        "component": {
+          "const": "Text"
+        },
+        "text": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "What is read."
+        },
+        "variant": {
+          "type": "string",
+          "enum": [
+            "title",
+            "subtitle",
+            "body",
+            "caption"
+          ],
+          "description": "The role of the text, not its size.",
+          "default": "body"
+        }
+      },
+      "required": [
+        "component",
+        "text"
+      ]
+    },
+    "Button": {
+      "type": "object",
+      "description": "Does something, and says what. For an action people understand without reading anything else.",
+      "properties": {
+        "component": {
+          "const": "Button"
+        },
+        "label": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "Verb and object."
+        },
+        "variant": {
+          "type": "string",
+          "enum": [
+            "primary",
+            "secondary",
+            "ghost",
+            "danger"
+          ],
+          "description": "One primary per view.",
+          "default": "primary"
+        },
+        "action": {
+          "$ref": "#/$defs/ClosedAction",
+          "description": "An action from the closed list."
+        }
+      },
+      "required": [
+        "component",
+        "label",
+        "action"
+      ]
+    },
+    "Chart": {
+      "type": "object",
+      "description": "One series: how it changes or how it compares. When the shape says more than the figures. To compare parts of a whole, as bars: length compares better than angle.",
+      "properties": {
+        "component": {
+          "const": "Chart"
+        },
+        "title": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "What you are looking at."
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "line",
+            "bar"
+          ],
+          "description": "line for time; bar to compare."
+        },
+        "data": {
+          "$ref": "#/$defs/BoundPath",
+          "description": "The rows."
+        },
+        "xKey": {
+          "type": "string",
+          "description": "The category column."
+        },
+        "yKey": {
+          "type": "string",
+          "description": "The figures column."
+        },
+        "summary": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "The takeaway, in one sentence."
+        }
+      },
+      "required": [
+        "component",
+        "title",
+        "kind",
+        "data",
+        "xKey",
+        "yKey",
+        "summary"
+      ]
+    },
+    "DataTable": {
+      "type": "object",
+      "description": "Rows to compare exactly. When someone will look for a specific value.",
+      "properties": {
+        "component": {
+          "const": "DataTable"
+        },
+        "caption": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "What the table shows."
+        },
+        "columns": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": [
+              "key",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "key": {
+                "type": "string"
+              },
+              "label": {
+                "$ref": "common_types.json#/$defs/DynamicString"
+              },
+              "format": {
+                "type": "string",
+                "enum": [
+                  "text",
+                  "number",
+                  "percent",
+                  "date"
+                ]
+              }
+            }
+          },
+          "description": "Key, text and format of each column."
+        },
+        "rows": {
+          "$ref": "#/$defs/BoundPath",
+          "description": "The rows."
+        }
+      },
+      "required": [
+        "component",
+        "caption",
+        "columns",
+        "rows"
+      ]
+    },
+    "KpiStrip": {
+      "type": "object",
+      "description": "Two to four figures read together. For “how are we doing?”.",
+      "allowedChildren": [
+        "MetricCard"
+      ],
+      "properties": {
+        "component": {
+          "const": "KpiStrip"
+        },
+        "children": {
+          "$ref": "common_types.json#/$defs/ChildList",
+          "description": "MetricCard only."
+        }
+      },
+      "required": [
+        "component",
+        "children"
+      ]
+    },
+    "MetricCard": {
+      "type": "object",
+      "description": "One figure with its unit and what it is compared to. When a single figure answers the question.",
+      "properties": {
+        "component": {
+          "const": "MetricCard"
+        },
+        "label": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "What it measures, with its unit."
+        },
+        "value": {
+          "$ref": "#/$defs/BoundValue",
+          "description": "The figure, already formatted."
+        },
+        "delta": {
+          "$ref": "#/$defs/BoundValue",
+          "description": "The change."
+        },
+        "comparison": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "What it is compared to."
+        },
+        "tone": {
+          "type": "string",
+          "enum": [
+            "neutral",
+            "success",
+            "error"
+          ],
+          "description": "Whether the change is good or bad.",
+          "default": "neutral"
+        }
+      },
+      "required": [
+        "component",
+        "label",
+        "value"
+      ]
+    },
+    "SourceNote": {
+      "type": "object",
+      "description": "Where the figures come from and when. Whenever an answer shows figures.",
+      "properties": {
+        "component": {
+          "const": "SourceNote"
+        },
+        "source": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "The system or report."
+        },
+        "period": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "Which days it covers."
+        },
+        "updatedAt": {
+          "$ref": "#/$defs/BoundValue",
+          "description": "The last update."
+        }
+      },
+      "required": [
+        "component",
+        "source"
+      ]
+    },
+    "Followups": {
+      "type": "object",
+      "description": "Up to three questions to go on. At the end of an answer, if there is a natural next step.",
+      "allowedParents": [
+        "Column",
+        "Surface"
+      ],
+      "properties": {
+        "component": {
+          "const": "Followups"
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "$ref": "common_types.json#/$defs/DynamicString"
+          },
+          "description": "Short questions, worded the way the person would."
+        }
+      },
+      "required": [
+        "component",
+        "items"
+      ]
+    },
+    "Proposal": {
+      "type": "object",
+      "description": "A change that only happens if the person approves it. Whenever the agent wants to change data.",
+      "allowedParents": [
+        "Column",
+        "Surface"
+      ],
+      "properties": {
+        "component": {
+          "const": "Proposal"
+        },
+        "title": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "What will change."
+        },
+        "reason": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "Why it is proposed."
+        },
+        "changes": {
+          "$ref": "#/$defs/BoundPath",
+          "description": "One to five changes, with before and after. All or none."
+        },
+        "proposalId": {
+          "$ref": "#/$defs/BoundPath",
+          "description": "A proposal the app already registered. What is shown and applied is that record."
+        },
+        "applyAction": {
+          "$ref": "#/$defs/ClosedAction",
+          "description": "apply_proposal."
+        },
+        "dismissAction": {
+          "$ref": "#/$defs/ClosedAction",
+          "description": "dismiss_proposal."
+        }
+      },
+      "required": [
+        "component",
+        "title",
+        "reason",
+        "changes",
+        "proposalId",
+        "applyAction",
+        "dismissAction"
+      ]
+    }
+  },
+  "functions": {
+    "formatNumber": {
+      "type": "object",
+      "description": "A figure with thousands separators.",
+      "returnType": "string",
+      "properties": {
+        "@call": {
+          "const": "formatNumber"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "$ref": "#/$defs/BoundPath"
+            },
+            "decimals": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            }
+          },
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "@call",
+        "args"
+      ],
+      "additionalProperties": false
+    },
+    "formatPercent": {
+      "type": "object",
+      "description": "A percentage. Takes 8 for 8%.",
+      "returnType": "string",
+      "properties": {
+        "@call": {
+          "const": "formatPercent"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "$ref": "#/$defs/BoundPath"
+            },
+            "sign": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "@call",
+        "args"
+      ],
+      "additionalProperties": false
+    },
+    "formatDate": {
+      "type": "object",
+      "description": "A written date, from YYYY-MM-DD.",
+      "returnType": "string",
+      "properties": {
+        "@call": {
+          "const": "formatDate"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "$ref": "#/$defs/BoundPath"
+            }
+          },
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "@call",
+        "args"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "BoundPath": {
+      "type": "object",
+      "properties": {
+        "@path": {
+          "type": "string",
+          "pattern": "^/"
+        }
+      },
+      "required": [
+        "@path"
+      ],
+      "additionalProperties": false
+    },
+    "BoundValue": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/BoundPath"
+        },
+        {
+          "$ref": "#/$defs/anyFunction"
+        }
+      ]
+    },
+    "ClosedAction": {
+      "type": "object",
+      "properties": {
+        "event": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "ask_followup",
+                "open_detail",
+                "apply_proposal",
+                "dismiss_proposal"
+              ]
+            },
+            "context": {
+              "type": "object"
+            },
+            "userMessage": {
+              "$ref": "common_types.json#/$defs/DynamicString"
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "event"
+      ],
+      "additionalProperties": false
+    },
+    "anyComponent": {
+      "oneOf": [
+        {
+          "$ref": "#/components/Card"
+        },
+        {
+          "$ref": "#/components/Column"
+        },
+        {
+          "$ref": "#/components/Divider"
+        },
+        {
+          "$ref": "#/components/Row"
+        },
+        {
+          "$ref": "#/components/StatusTag"
+        },
+        {
+          "$ref": "#/components/Text"
+        },
+        {
+          "$ref": "#/components/Button"
+        },
+        {
+          "$ref": "#/components/Chart"
+        },
+        {
+          "$ref": "#/components/DataTable"
+        },
+        {
+          "$ref": "#/components/KpiStrip"
+        },
+        {
+          "$ref": "#/components/MetricCard"
+        },
+        {
+          "$ref": "#/components/SourceNote"
+        },
+        {
+          "$ref": "#/components/Followups"
+        },
+        {
+          "$ref": "#/components/Proposal"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "component"
+      }
+    },
+    "anyFunction": {
+      "oneOf": [
+        {
+          "$ref": "#/functions/formatNumber"
+        },
+        {
+          "$ref": "#/functions/formatPercent"
+        },
+        {
+          "$ref": "#/functions/formatDate"
+        }
+      ]
+    }
+  }
+}

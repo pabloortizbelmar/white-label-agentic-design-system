@@ -1,0 +1,51 @@
+# White label - agentic design system
+
+> React pieces, tokens and a catalog so an agent can compose interface. The agent composes, the design system decides, the person approves.
+
+- [DESIGN.md](DESIGN.md)
+- [catalog.json](catalog.json)
+- [ds.json](ds.json)
+- [AGENTS.md](AGENTS.md)
+
+## Pieces
+
+- [Card](contracts/Card.json): Groups what belongs to one topic.
+- [Column](contracts/Column.json): Stacks pieces top to bottom, in reading order.
+- [Divider](contracts/Divider.json): A line between two consecutive topics.
+- [Row](contracts/Row.json): Places pieces side by side; on narrow screens it becomes a column.
+- [Icon](contracts/Icon.json): A drawing that goes with a word.
+- [Link](contracts/Link.json): Goes somewhere else.
+- [StatusTag](contracts/StatusTag.json): The state of one thing, in a word.
+- [Text](contracts/Text.json): A title, an explanation or a note.
+- [Button](contracts/Button.json): Does something, and says what.
+- [IconButton](contracts/IconButton.json): A familiar action with no visible text.
+- [Checkbox](contracts/Checkbox.json): Yes or no, about one thing.
+- [Selector](contracts/Selector.json): Choose one of a few options.
+- [TextInput](contracts/TextInput.json): A short written answer.
+- [Chart](contracts/Chart.json): One series: how it changes or how it compares.
+- [DataTable](contracts/DataTable.json): Rows to compare exactly.
+- [KpiStrip](contracts/KpiStrip.json): Two to four figures read together.
+- [MetricCard](contracts/MetricCard.json): One figure with its unit and what it is compared to.
+- [SourceNote](contracts/SourceNote.json): Where the figures come from and when.
+- [Branches](contracts/Branches.json): The versions of one message, without losing any.
+- [ChatMessage](contracts/ChatMessage.json): What each side said.
+- [Checkpoint](contracts/Checkpoint.json): A saved point of the work you can go back to.
+- [CitedText](contracts/CitedText.json): An answer where each claim shows where it comes from.
+- [Composer](contracts/Composer.json): The field where people write to the agent.
+- [Followups](contracts/Followups.json): Up to three questions to go on.
+- [Memory](contracts/Memory.json): What the agent remembers about you, to correct it or forget it.
+- [MessageQueue](contracts/MessageQueue.json): What you wrote while the agent was working, waiting for its turn.
+- [Plan](contracts/Plan.json): The steps the agent will follow and where it is now.
+- [Proposal](contracts/Proposal.json): A change that only happens if the person approves it.
+- [Reasoning](contracts/Reasoning.json): What the agent consulted to answer.
+- [SourceList](contracts/SourceList.json): The sources of an answer, folded into one line.
+- [StreamingText](contracts/StreamingText.json): An answer you can read while it arrives.
+- [TaskList](contracts/TaskList.json): The agent’s tasks: the ones done and the ones left.
+- [TextLoading](contracts/TextLoading.json): A short wait that says which stage it is at.
+- [ThinkingIndicator](contracts/ThinkingIndicator.json): Says what the agent is doing while you wait.
+- [ToolCalls](contracts/ToolCalls.json): The calls the agent made, with their result and time.
+- [Dialog](contracts/Dialog.json): A decision that stops everything else.
+- [EmptyState](contracts/EmptyState.json): Nothing here yet, and how to change that.
+- [ErrorState](contracts/ErrorState.json): Something failed, and how to go on.
+- [Skeleton](contracts/Skeleton.json): Holds the place of what is loading.
+- [Toast](contracts/Toast.json): Confirms something that already happened.

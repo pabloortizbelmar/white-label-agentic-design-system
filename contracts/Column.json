@@ -1,0 +1,57 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Column",
+  "group": "layout",
+  "agent": true,
+  "purpose": {
+    "es": "Apila piezas de arriba abajo, en el orden en que se leen.",
+    "en": "Stacks pieces top to bottom, in reading order."
+  },
+  "a2ui": "Column",
+  "props": {
+    "children": {
+      "type": "children",
+      "required": true,
+      "description": {
+        "es": "Las piezas que van dentro.",
+        "en": "The pieces inside."
+      }
+    },
+    "spacing": {
+      "type": "enum",
+      "values": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "default": "md",
+      "description": {
+        "es": "Aire entre las piezas.",
+        "en": "Space between pieces."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Para casi toda respuesta: primero la respuesta, después la evidencia.",
+        "en": "For almost any answer: the answer first, the evidence after."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Cuando dos piezas se comparan de un vistazo.",
+          "en": "When two pieces are compared at a glance."
+        },
+        "instead": "Row"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "El orden visual es el mismo del documento.",
+      "en": "Visual order matches document order."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Dialog",
+  "group": "feedback",
+  "agent": false,
+  "purpose": {
+    "es": "Una decisión que detiene lo demás.",
+    "en": "A decision that stops everything else."
+  },
+  "a2ui": "Modal",
+  "props": {
+    "open": {
+      "type": "boolean",
+      "required": true,
+      "description": {
+        "es": "Está abierto.",
+        "en": "It is open."
+      }
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "La consecuencia.",
+        "en": "The consequence."
+      }
+    },
+    "children": {
+      "type": "children",
+      "required": true,
+      "description": {
+        "es": "La explicación.",
+        "en": "The explanation."
+      }
+    },
+    "confirmLabel": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "El verbo de lo que hará.",
+        "en": "The verb of what it will do."
+      }
+    },
+    "danger": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "Borra algo o no se puede deshacer.",
+        "en": "Deletes something or cannot be undone."
+      }
+    },
+    "onConfirm": {
+      "type": "callback",
+      "ts": "() => void",
+      "required": true,
+      "description": {
+        "es": "La persona confirmó.",
+        "en": "The person confirmed."
+      }
+    },
+    "onClose": {
+      "type": "callback",
+      "ts": "() => void",
+      "required": true,
+      "description": {
+        "es": "La persona salió.",
+        "en": "The person left."
+      }
+    }
+  },
+  "states": [
+    "open",
+    "closed"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Antes de borrar algo que no vuelve.",
+        "en": "Before deleting something that will not come back."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para un cambio que se puede deshacer.",
+          "en": "For a change that can be undone."
+        },
+        "instead": "Toast"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "El foco entra en la salida segura, queda dentro y vuelve a su origen.",
+      "en": "Focus enters on the safe way out, stays inside and returns to its origin."
+    }
+  ],
+  "example": {
+    "title": {
+      "es": "Vas a borrar la estación Mercado",
+      "en": "You are about to delete Market station"
+    },
+    "confirmLabel": {
+      "es": "Borrar estación",
+      "en": "Delete station"
+    },
+    "danger": true
+  }
+}

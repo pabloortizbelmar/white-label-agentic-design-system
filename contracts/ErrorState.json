@@ -1,0 +1,68 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "ErrorState",
+  "group": "feedback",
+  "agent": false,
+  "purpose": {
+    "es": "Algo falló, y cómo seguir.",
+    "en": "Something failed, and how to go on."
+  },
+  "props": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "Qué pasó.",
+        "en": "What happened."
+      }
+    },
+    "detail": {
+      "type": "string",
+      "description": {
+        "es": "Qué se conserva o qué hacer.",
+        "en": "What is kept or what to do."
+      }
+    },
+    "onRetry": {
+      "type": "callback",
+      "ts": "() => void",
+      "description": {
+        "es": "Intenta de nuevo.",
+        "en": "Tries again."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "En el lugar exacto donde iba lo que falló.",
+        "en": "Exactly where the failed piece would have been."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Cuando no hay datos, pero nada falló.",
+          "en": "When there is no data, but nothing failed."
+        },
+        "instead": "EmptyState"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Se anuncia al aparecer.",
+      "en": "Announced when it appears."
+    }
+  ],
+  "example": {
+    "title": {
+      "es": "No pudimos leer los viajes",
+      "en": "We could not read the trips"
+    },
+    "detail": {
+      "es": "Tu pregunta sigue aquí. Intenta de nuevo.",
+      "en": "Your question is still here. Try again."
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "StreamingText",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Una respuesta que se lee mientras llega.",
+    "en": "An answer you can read while it arrives."
+  },
+  "props": {
+    "text": {
+      "type": "text",
+      "required": true,
+      "description": {
+        "es": "Lo recibido hasta ahora.",
+        "en": "What has been received so far."
+      }
+    },
+    "streaming": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "Todavía está llegando.",
+        "en": "It is still arriving."
+      }
+    }
+  },
+  "states": [
+    "streaming",
+    "done"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando la respuesta es larga y conviene empezar a leerla antes de que termine.",
+        "en": "When the answer is long and it helps to start reading before it ends."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para un texto que ya está completo.",
+          "en": "For a text that is already complete."
+        },
+        "instead": "Text"
+      },
+      {
+        "when": {
+          "es": "Mientras no llega ninguna palabra.",
+          "en": "While no word has arrived."
+        },
+        "instead": "TextLoading"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "El lector de pantalla recibe el texto cuando termina, no palabra por palabra.",
+      "en": "Screen readers get the text when it ends, not word by word."
+    },
+    {
+      "es": "Siempre es texto: nunca interpreta marcas.",
+      "en": "It is always text: it never interprets markup."
+    }
+  ],
+  "example": {
+    "text": {
+      "es": "Mercado se vacía antes de las nueve. Parque tiene bicicletas de sobra a esa hora, y queda a diez minutos.",
+      "en": "Market runs empty before nine. Park has bikes to spare at that time, and it is ten minutes away."
+    }
+  }
+}

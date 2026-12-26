@@ -1,0 +1,58 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "ChatMessage",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Lo que dijo cada parte.",
+    "en": "What each side said."
+  },
+  "props": {
+    "from": {
+      "type": "enum",
+      "values": [
+        "user",
+        "agent"
+      ],
+      "required": true,
+      "description": {
+        "es": "La persona va en burbuja; el agente, sin ella.",
+        "en": "The person gets a bubble; the agent does not."
+      }
+    },
+    "children": {
+      "type": "children",
+      "required": true,
+      "description": {
+        "es": "Texto o una respuesta con piezas.",
+        "en": "Text or an answer made of pieces."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "En toda conversación, en orden.",
+        "en": "In every conversation, in order."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para avisar que algo se guardó.",
+          "en": "To say that something was saved."
+        },
+        "instead": "Toast"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Dice quién habla aunque no se vea.",
+      "en": "Says who is speaking even if not visible."
+    }
+  ],
+  "example": {
+    "from": "user"
+  }
+}

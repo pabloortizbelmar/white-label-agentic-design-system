@@ -1,0 +1,102 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Checkpoint",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Un punto guardado del trabajo al que se puede volver.",
+    "en": "A saved point of the work you can go back to."
+  },
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "Qué había en ese punto.",
+        "en": "What was there at that point."
+      }
+    },
+    "detail": {
+      "type": "string",
+      "description": {
+        "es": "Cuándo se guardó o qué incluye.",
+        "en": "When it was saved or what it includes."
+      }
+    },
+    "status": {
+      "type": "enum",
+      "values": [
+        "saved",
+        "restored"
+      ],
+      "default": "saved",
+      "description": {
+        "es": "Si se volvió a este punto.",
+        "en": "Whether the work went back to this point."
+      }
+    },
+    "onRestore": {
+      "type": "callback",
+      "ts": "() => void",
+      "only": "react",
+      "required": true,
+      "description": {
+        "es": "Vuelve a este punto.",
+        "en": "Goes back to this point."
+      }
+    },
+    "onRedo": {
+      "type": "callback",
+      "ts": "() => void",
+      "only": "react",
+      "description": {
+        "es": "Recupera lo que venía después.",
+        "en": "Brings back what came after."
+      }
+    }
+  },
+  "states": [
+    "saved",
+    "restored"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Antes de que el agente cambie varias cosas a la vez.",
+        "en": "Before the agent changes several things at once."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para deshacer un solo cambio aprobado.",
+          "en": "To undo a single approved change."
+        },
+        "instead": "Proposal"
+      },
+      {
+        "when": {
+          "es": "Para comparar versiones de un mensaje.",
+          "en": "To compare versions of a message."
+        },
+        "instead": "Branches"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "El botón es el mismo antes y después: el foco no se pierde.",
+      "en": "The button is the same before and after: focus is not lost."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Antes de mover las bicicletas",
+      "en": "Before moving the bikes"
+    },
+    "detail": {
+      "es": "Hoy, 8:40",
+      "en": "Today, 8:40"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Branches",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Las versiones de un mismo mensaje, sin perder ninguna.",
+    "en": "The versions of one message, without losing any."
+  },
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "Qué se está comparando.",
+        "en": "What is being compared."
+      }
+    },
+    "count": {
+      "type": "number",
+      "required": true,
+      "description": {
+        "es": "Cuántas versiones hay.",
+        "en": "How many versions there are."
+      }
+    },
+    "index": {
+      "type": "number",
+      "required": true,
+      "description": {
+        "es": "La versión visible, desde 0.",
+        "en": "The visible version, from 0."
+      }
+    },
+    "onSelect": {
+      "type": "callback",
+      "ts": "(index: number) => void",
+      "only": "react",
+      "required": true,
+      "description": {
+        "es": "La versión que se quiere ver.",
+        "en": "The version to be seen."
+      }
+    },
+    "children": {
+      "type": "children",
+      "required": true,
+      "description": {
+        "es": "La versión visible.",
+        "en": "The visible version."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando la persona edita una pregunta o pide otra respuesta y quiere conservar la anterior.",
+        "en": "When the person edits a question or asks for another answer and wants to keep the previous one."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para volver atrás todo un trabajo.",
+          "en": "To take a whole piece of work back."
+        },
+        "instead": "Checkpoint"
+      },
+      {
+        "when": {
+          "es": "Para elegir entre opciones distintas.",
+          "en": "To choose between different options."
+        },
+        "instead": "Selector"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Al cambiar, el lector de pantalla oye qué versión se ve.",
+      "en": "On change, screen readers hear which version is shown."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Respuesta",
+      "en": "Answer"
+    },
+    "count": 3,
+    "index": 0
+  }
+}

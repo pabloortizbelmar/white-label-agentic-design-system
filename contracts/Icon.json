@@ -1,0 +1,90 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Icon",
+  "group": "content",
+  "agent": false,
+  "purpose": {
+    "es": "Un dibujo que acompaña a una palabra.",
+    "en": "A drawing that goes with a word."
+  },
+  "a2ui": "Icon",
+  "props": {
+    "name": {
+      "type": "enum",
+      "values": [
+        "arrow-right",
+        "arrow-up",
+        "bike",
+        "bookmark",
+        "check",
+        "chevron-down",
+        "chevron-left",
+        "chevron-right",
+        "close",
+        "edit",
+        "external",
+        "info",
+        "minus",
+        "plus",
+        "refresh",
+        "search",
+        "settings",
+        "stop",
+        "trash",
+        "undo",
+        "warning"
+      ],
+      "required": true,
+      "description": {
+        "es": "El dibujo, de un conjunto cerrado.",
+        "en": "The drawing, from a closed set."
+      }
+    },
+    "size": {
+      "type": "enum",
+      "values": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "default": "md",
+      "description": {
+        "es": "16, 20 o 24 px.",
+        "en": "16, 20 or 24 px."
+      }
+    },
+    "label": {
+      "type": "string",
+      "description": {
+        "es": "Solo si el dibujo va sin texto al lado.",
+        "en": "Only when there is no text next to it."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Para reconocer más rápido una acción que ya tiene nombre.",
+        "en": "To recognize faster an action that already has a name."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Como única señal de un estado.",
+          "en": "As the only sign of a state."
+        },
+        "instead": "StatusTag"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Sin label se oculta al lector de pantalla.",
+      "en": "Without label it is hidden from screen readers."
+    }
+  ],
+  "example": {
+    "name": "bike"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "SourceList",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Las fuentes de una respuesta, plegadas en una línea.",
+    "en": "The sources of an answer, folded into one line."
+  },
+  "props": {
+    "sources": {
+      "type": "list",
+      "ts": "{ id: string; title: string; url?: string; snippet?: string }[]",
+      "required": true,
+      "description": {
+        "es": "Las fuentes. Solo se enlazan direcciones http o https.",
+        "en": "The sources. Only http or https addresses are linked."
+      }
+    },
+    "defaultOpen": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "Parte abierta.",
+        "en": "Starts open."
+      }
+    }
+  },
+  "states": [
+    "open"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando una respuesta se apoya en dos fuentes o más.",
+        "en": "When an answer rests on two sources or more."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para una sola fuente y su fecha.",
+          "en": "For a single source and its date."
+        },
+        "instead": "SourceNote"
+      },
+      {
+        "when": {
+          "es": "Cuando importa qué frase sale de cada fuente.",
+          "en": "When it matters which sentence comes from each source."
+        },
+        "instead": "CitedText"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "El enlace avisa que abre otro sitio.",
+      "en": "The link says that it opens another site."
+    }
+  ],
+  "example": {
+    "defaultOpen": true
+  }
+}

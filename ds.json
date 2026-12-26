@@ -1,0 +1,4526 @@
+{
+  "name": "White label - agentic design system",
+  "version": "1.0.0",
+  "prefix": "wl",
+  "catalogId": "https://example.com/white-label/catalog/v1.json",
+  "language": "en",
+  "tokens": {
+    "primitives": {
+      "$description": "Primitivos (formato DTCG). Una marca reemplaza lo que está aquí; los roles de semantic.json no se tocan.",
+      "color": {
+        "brand": {
+          "100": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8941,
+                0.9294,
+                1
+              ],
+              "hex": "#E4EDFF"
+            }
+          },
+          "200": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7765,
+                0.8549,
+                0.9961
+              ],
+              "hex": "#C6DAFE"
+            }
+          },
+          "300": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6157,
+                0.7451,
+                0.9843
+              ],
+              "hex": "#9DBEFB"
+            }
+          },
+          "400": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.4549,
+                0.6196,
+                0.9176
+              ],
+              "hex": "#749EEA"
+            }
+          },
+          "500": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.3216,
+                0.4941,
+                0.8157
+              ],
+              "hex": "#527ED0"
+            }
+          },
+          "600": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.2353,
+                0.4,
+                0.7137
+              ],
+              "hex": "#3C66B6"
+            }
+          },
+          "700": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1608,
+                0.3098,
+                0.5961
+              ],
+              "hex": "#294F98"
+            }
+          },
+          "800": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.102,
+                0.2118,
+                0.4275
+              ],
+              "hex": "#1A366D"
+            }
+          },
+          "900": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.0627,
+                0.1373,
+                0.2863
+              ],
+              "hex": "#102349"
+            }
+          },
+          "$type": "color"
+        },
+        "neutral": {
+          "0": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "hex": "#FFFFFF"
+            }
+          },
+          "50": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9569,
+                0.9647,
+                0.9804
+              ],
+              "hex": "#F4F6FA"
+            }
+          },
+          "100": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9137,
+                0.9216,
+                0.9373
+              ],
+              "hex": "#E9EBEF"
+            }
+          },
+          "200": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8431,
+                0.851,
+                0.8627
+              ],
+              "hex": "#D7D9DC"
+            }
+          },
+          "300": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7255,
+                0.7294,
+                0.7451
+              ],
+              "hex": "#B9BABE"
+            }
+          },
+          "400": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6039,
+                0.6078,
+                0.6196
+              ],
+              "hex": "#9A9B9E"
+            }
+          },
+          "500": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.4667,
+                0.4745,
+                0.4863
+              ],
+              "hex": "#77797C"
+            }
+          },
+          "600": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.3569,
+                0.3608,
+                0.3725
+              ],
+              "hex": "#5B5C5F"
+            }
+          },
+          "700": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.251,
+                0.2549,
+                0.2667
+              ],
+              "hex": "#404144"
+            }
+          },
+          "800": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1686,
+                0.1765,
+                0.1843
+              ],
+              "hex": "#2B2D2F"
+            }
+          },
+          "900": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1137,
+                0.1176,
+                0.1255
+              ],
+              "hex": "#1D1E20"
+            }
+          },
+          "950": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.0667,
+                0.0745,
+                0.0824
+              ],
+              "hex": "#111315"
+            }
+          },
+          "$type": "color"
+        },
+        "success": {
+          "100": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8784,
+                0.949,
+                0.902
+              ],
+              "hex": "#E0F2E6"
+            }
+          },
+          "300": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6078,
+                0.8275,
+                0.698
+              ],
+              "hex": "#9BD3B2"
+            }
+          },
+          "700": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.0549,
+                0.3961,
+                0.2471
+              ],
+              "hex": "#0E653F"
+            }
+          },
+          "900": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.0824,
+                0.2078,
+                0.1412
+              ],
+              "hex": "#153524"
+            }
+          },
+          "$type": "color"
+        },
+        "warning": {
+          "100": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9686,
+                0.9216,
+                0.8588
+              ],
+              "hex": "#F7EBDB"
+            }
+          },
+          "300": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8824,
+                0.7451,
+                0.5569
+              ],
+              "hex": "#E1BE8E"
+            }
+          },
+          "700": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.451,
+                0.298,
+                0.0078
+              ],
+              "hex": "#734C02"
+            }
+          },
+          "900": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.2353,
+                0.1647,
+                0.0549
+              ],
+              "hex": "#3C2A0E"
+            }
+          },
+          "$type": "color"
+        },
+        "error": {
+          "100": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9961,
+                0.9059,
+                0.8941
+              ],
+              "hex": "#FEE7E4"
+            }
+          },
+          "300": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9961,
+                0.6706,
+                0.6314
+              ],
+              "hex": "#FEABA1"
+            }
+          },
+          "700": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6078,
+                0.1216,
+                0.1137
+              ],
+              "hex": "#9B1F1D"
+            }
+          },
+          "900": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.3098,
+                0.102,
+                0.0902
+              ],
+              "hex": "#4F1A17"
+            }
+          },
+          "$type": "color"
+        }
+      },
+      "font": {
+        "family": {
+          "$type": "fontFamily",
+          "text": {
+            "$value": [
+              "Hanken Grotesk",
+              "system-ui",
+              "sans-serif"
+            ]
+          },
+          "title": {
+            "$value": [
+              "Hanken Grotesk",
+              "system-ui",
+              "sans-serif"
+            ]
+          }
+        },
+        "weight": {
+          "$type": "fontWeight",
+          "regular": {
+            "$value": 400
+          },
+          "medium": {
+            "$value": 500
+          },
+          "strong": {
+            "$value": 600
+          }
+        },
+        "size": {
+          "$type": "dimension",
+          "caption": {
+            "$value": {
+              "value": 13,
+              "unit": "px"
+            }
+          },
+          "body": {
+            "$value": {
+              "value": 15,
+              "unit": "px"
+            }
+          },
+          "lead": {
+            "$value": {
+              "value": 18,
+              "unit": "px"
+            }
+          },
+          "title": {
+            "$value": {
+              "value": 24,
+              "unit": "px"
+            }
+          },
+          "display": {
+            "$value": {
+              "value": 34,
+              "unit": "px"
+            }
+          }
+        },
+        "line": {
+          "$type": "number",
+          "tight": {
+            "$value": 1.2
+          },
+          "text": {
+            "$value": 1.5
+          }
+        }
+      },
+      "space": {
+        "$type": "dimension",
+        "xs": {
+          "$value": {
+            "value": 4,
+            "unit": "px"
+          }
+        },
+        "sm": {
+          "$value": {
+            "value": 8,
+            "unit": "px"
+          }
+        },
+        "md": {
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          }
+        },
+        "lg": {
+          "$value": {
+            "value": 24,
+            "unit": "px"
+          }
+        },
+        "xl": {
+          "$value": {
+            "value": 40,
+            "unit": "px"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "control": {
+          "$value": {
+            "value": 12,
+            "unit": "px"
+          }
+        },
+        "card": {
+          "$value": {
+            "value": 20,
+            "unit": "px"
+          }
+        },
+        "pill": {
+          "$value": {
+            "value": 999,
+            "unit": "px"
+          }
+        }
+      },
+      "size": {
+        "$type": "dimension",
+        "control-sm": {
+          "$value": {
+            "value": 36,
+            "unit": "px"
+          }
+        },
+        "control-md": {
+          "$value": {
+            "value": 44,
+            "unit": "px"
+          }
+        },
+        "control-lg": {
+          "$value": {
+            "value": 52,
+            "unit": "px"
+          }
+        }
+      },
+      "duration": {
+        "120": {
+          "$value": {
+            "value": 120,
+            "unit": "ms"
+          }
+        },
+        "160": {
+          "$value": {
+            "value": 160,
+            "unit": "ms"
+          }
+        },
+        "240": {
+          "$value": {
+            "value": 240,
+            "unit": "ms"
+          }
+        },
+        "320": {
+          "$value": {
+            "value": 320,
+            "unit": "ms"
+          }
+        },
+        "1600": {
+          "$value": {
+            "value": 1600,
+            "unit": "ms"
+          }
+        },
+        "$type": "duration"
+      },
+      "ease": {
+        "$type": "cubicBezier",
+        "out": {
+          "$value": [
+            0.2,
+            0,
+            0,
+            1
+          ]
+        },
+        "in": {
+          "$value": [
+            0.4,
+            0,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "semantic": {
+      "$description": "Roles. Cada uno apunta a un primitivo, en claro y en oscuro. Los componentes usan solo estos nombres.",
+      "color": {
+        "$type": "color",
+        "surface": {
+          "page": {
+            "$value": "{color.neutral.50}",
+            "$description": "Fondo de la página",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.neutral.950}"
+              }
+            }
+          },
+          "card": {
+            "$value": "{color.neutral.0}",
+            "$description": "Tarjeta y paneles",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.neutral.900}"
+              }
+            }
+          },
+          "soft": {
+            "$value": "{color.neutral.100}",
+            "$description": "Burbuja de la persona, campo y zonas suaves",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.neutral.800}"
+              }
+            }
+          }
+        },
+        "text": {
+          "primary": {
+            "$value": "{color.neutral.900}",
+            "$description": "Texto principal",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.neutral.50}"
+              }
+            }
+          },
+          "secondary": {
+            "$value": "{color.neutral.600}",
+            "$description": "Texto de apoyo",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.neutral.300}"
+              }
+            }
+          },
+          "on-brand": {
+            "$value": "{color.neutral.0}",
+            "$description": "Texto sobre el color de marca",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.neutral.950}"
+              }
+            }
+          },
+          "on-danger": {
+            "$value": "{color.neutral.0}",
+            "$description": "Texto sobre el rojo de borrar",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.neutral.950}"
+              }
+            }
+          }
+        },
+        "line": {
+          "soft": {
+            "$value": "{color.neutral.200}",
+            "$description": "Línea que separa; no informa nada por sí sola",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.neutral.700}"
+              }
+            }
+          },
+          "control": {
+            "$value": "{color.neutral.500}",
+            "$description": "Borde de lo que se puede tocar (3:1)",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.neutral.400}"
+              }
+            }
+          }
+        },
+        "brand": {
+          "solid": {
+            "$value": "{color.brand.700}",
+            "$description": "Acción principal y serie de los gráficos",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.brand.300}"
+              }
+            }
+          },
+          "hover": {
+            "$value": "{color.brand.800}",
+            "$description": "Acción principal al pasar por encima",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.brand.200}"
+              }
+            }
+          },
+          "soft": {
+            "$value": "{color.brand.100}",
+            "$description": "Fondo de lo elegido",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.brand.900}"
+              }
+            }
+          },
+          "on-soft": {
+            "$value": "{color.brand.800}",
+            "$description": "Texto sobre el fondo de lo elegido",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.brand.200}"
+              }
+            }
+          }
+        },
+        "success": {
+          "text": {
+            "$value": "{color.success.700}",
+            "$description": "Salió bien",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.success.300}"
+              }
+            }
+          },
+          "soft": {
+            "$value": "{color.success.100}",
+            "$description": "Fondo de salió bien",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.success.900}"
+              }
+            }
+          }
+        },
+        "warning": {
+          "text": {
+            "$value": "{color.warning.700}",
+            "$description": "Requiere atención",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.warning.300}"
+              }
+            }
+          },
+          "soft": {
+            "$value": "{color.warning.100}",
+            "$description": "Fondo de requiere atención",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.warning.900}"
+              }
+            }
+          }
+        },
+        "error": {
+          "text": {
+            "$value": "{color.error.700}",
+            "$description": "Falló, o borra algo",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.error.300}"
+              }
+            }
+          },
+          "soft": {
+            "$value": "{color.error.100}",
+            "$description": "Fondo de falló",
+            "$extensions": {
+              "mode": {
+                "dark": "{color.error.900}"
+              }
+            }
+          }
+        },
+        "focus": {
+          "$value": "{color.brand.600}",
+          "$description": "Anillo de foco",
+          "$extensions": {
+            "mode": {
+              "dark": "{color.brand.300}"
+            }
+          }
+        }
+      },
+      "motion": {
+        "feedback": {
+          "$type": "transition",
+          "$value": {
+            "duration": "{duration.120}",
+            "timingFunction": "{ease.out}"
+          },
+          "$description": "Respuesta a un toque"
+        },
+        "enter": {
+          "$type": "transition",
+          "$value": {
+            "duration": "{duration.240}",
+            "timingFunction": "{ease.out}"
+          },
+          "$description": "Algo nuevo entra"
+        },
+        "exit": {
+          "$type": "transition",
+          "$value": {
+            "duration": "{duration.160}",
+            "timingFunction": "{ease.in}"
+          },
+          "$description": "Algo se va, más rápido de lo que entró"
+        },
+        "overlay": {
+          "$type": "transition",
+          "$value": {
+            "duration": "{duration.320}",
+            "timingFunction": "{ease.out}"
+          },
+          "$description": "Un diálogo se abre"
+        },
+        "wait": {
+          "$type": "transition",
+          "$value": {
+            "duration": "{duration.1600}",
+            "timingFunction": "{ease.out}"
+          },
+          "$description": "La única onda de espera"
+        }
+      }
+    },
+    "brands": {
+      "moss": {
+        "$description": "Musgo: verde profundo, curvas amplias.",
+        "$extensions": {
+          "label": {
+            "es": "Musgo",
+            "en": "Moss"
+          }
+        },
+        "color": {
+          "brand": {
+            "100": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.8784,
+                  0.949,
+                  0.9059
+                ],
+                "hex": "#E0F2E7"
+              }
+            },
+            "200": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.7647,
+                  0.8863,
+                  0.8118
+                ],
+                "hex": "#C3E2CF"
+              }
+            },
+            "300": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.6039,
+                  0.7961,
+                  0.6824
+                ],
+                "hex": "#9ACBAE"
+              }
+            },
+            "400": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.4353,
+                  0.6863,
+                  0.5412
+                ],
+                "hex": "#6FAF8A"
+              }
+            },
+            "500": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.2863,
+                  0.5686,
+                  0.4157
+                ],
+                "hex": "#49916A"
+              }
+            },
+            "600": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.1882,
+                  0.4745,
+                  0.3294
+                ],
+                "hex": "#307954"
+              }
+            },
+            "700": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.098,
+                  0.3804,
+                  0.2471
+                ],
+                "hex": "#19613F"
+              }
+            },
+            "800": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.0549,
+                  0.2667,
+                  0.1686
+                ],
+                "hex": "#0E442B"
+              }
+            },
+            "900": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.0353,
+                  0.1765,
+                  0.1059
+                ],
+                "hex": "#092D1B"
+              }
+            },
+            "$type": "color"
+          },
+          "neutral": {
+            "0": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  1,
+                  1,
+                  1
+                ],
+                "hex": "#FFFFFF"
+              }
+            },
+            "50": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.949,
+                  0.9725,
+                  0.9529
+                ],
+                "hex": "#F2F8F3"
+              }
+            },
+            "100": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.9059,
+                  0.9294,
+                  0.9098
+                ],
+                "hex": "#E7EDE8"
+              }
+            },
+            "200": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.8353,
+                  0.8588,
+                  0.8392
+                ],
+                "hex": "#D5DBD6"
+              }
+            },
+            "300": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.7176,
+                  0.7373,
+                  0.7176
+                ],
+                "hex": "#B7BCB7"
+              }
+            },
+            "400": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.5961,
+                  0.6157,
+                  0.5961
+                ],
+                "hex": "#989D98"
+              }
+            },
+            "500": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.4588,
+                  0.4784,
+                  0.4627
+                ],
+                "hex": "#757A76"
+              }
+            },
+            "600": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.349,
+                  0.3686,
+                  0.3529
+                ],
+                "hex": "#595E5A"
+              }
+            },
+            "700": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.2431,
+                  0.2588,
+                  0.2471
+                ],
+                "hex": "#3E423F"
+              }
+            },
+            "800": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.1647,
+                  0.1804,
+                  0.1647
+                ],
+                "hex": "#2A2E2A"
+              }
+            },
+            "900": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.1059,
+                  0.1216,
+                  0.1098
+                ],
+                "hex": "#1B1F1C"
+              }
+            },
+            "950": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.0627,
+                  0.0784,
+                  0.0667
+                ],
+                "hex": "#101411"
+              }
+            },
+            "$type": "color"
+          }
+        },
+        "font": {
+          "family": {
+            "$type": "fontFamily",
+            "text": {
+              "$value": [
+                "ui-rounded",
+                "SF Pro Rounded",
+                "Hanken Grotesk",
+                "system-ui",
+                "sans-serif"
+              ]
+            },
+            "title": {
+              "$value": [
+                "ui-rounded",
+                "SF Pro Rounded",
+                "Hanken Grotesk",
+                "system-ui",
+                "sans-serif"
+              ]
+            }
+          }
+        },
+        "radius": {
+          "$type": "dimension",
+          "control": {
+            "$value": {
+              "value": 22,
+              "unit": "px"
+            }
+          },
+          "card": {
+            "$value": {
+              "value": 28,
+              "unit": "px"
+            }
+          }
+        }
+      },
+      "plum": {
+        "$description": "Ciruela: esquinas casi rectas y títulos con serifa.",
+        "$extensions": {
+          "label": {
+            "es": "Ciruela",
+            "en": "Plum"
+          }
+        },
+        "color": {
+          "brand": {
+            "100": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.9961,
+                  0.898,
+                  0.949
+                ],
+                "hex": "#FEE5F2"
+              }
+            },
+            "200": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.9686,
+                  0.7922,
+                  0.8863
+                ],
+                "hex": "#F7CAE2"
+              }
+            },
+            "300": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.9137,
+                  0.651,
+                  0.7961
+                ],
+                "hex": "#E9A6CB"
+              }
+            },
+            "400": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.8235,
+                  0.502,
+                  0.6863
+                ],
+                "hex": "#D280AF"
+              }
+            },
+            "500": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.7098,
+                  0.3647,
+                  0.5725
+                ],
+                "hex": "#B55D92"
+              }
+            },
+            "600": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.6078,
+                  0.2745,
+                  0.4784
+                ],
+                "hex": "#9B467A"
+              }
+            },
+            "700": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.498,
+                  0.1922,
+                  0.3843
+                ],
+                "hex": "#7F3162"
+              }
+            },
+            "800": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.3569,
+                  0.1255,
+                  0.2706
+                ],
+                "hex": "#5B2045"
+              }
+            },
+            "900": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.2353,
+                  0.0784,
+                  0.1765
+                ],
+                "hex": "#3C142D"
+              }
+            },
+            "$type": "color"
+          },
+          "neutral": {
+            "0": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  1,
+                  1,
+                  1
+                ],
+                "hex": "#FFFFFF"
+              }
+            },
+            "50": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.9804,
+                  0.9569,
+                  0.9725
+                ],
+                "hex": "#FAF4F8"
+              }
+            },
+            "100": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.9373,
+                  0.9137,
+                  0.9294
+                ],
+                "hex": "#EFE9ED"
+              }
+            },
+            "200": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.8627,
+                  0.8431,
+                  0.8549
+                ],
+                "hex": "#DCD7DA"
+              }
+            },
+            "300": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.7451,
+                  0.7255,
+                  0.7373
+                ],
+                "hex": "#BEB9BC"
+              }
+            },
+            "400": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.6196,
+                  0.6039,
+                  0.6157
+                ],
+                "hex": "#9E9A9D"
+              }
+            },
+            "500": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.4863,
+                  0.4667,
+                  0.4784
+                ],
+                "hex": "#7C777A"
+              }
+            },
+            "600": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.3725,
+                  0.3569,
+                  0.3647
+                ],
+                "hex": "#5F5B5D"
+              }
+            },
+            "700": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.2667,
+                  0.251,
+                  0.2588
+                ],
+                "hex": "#444042"
+              }
+            },
+            "800": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.1843,
+                  0.1686,
+                  0.1804
+                ],
+                "hex": "#2F2B2E"
+              }
+            },
+            "900": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.1255,
+                  0.1137,
+                  0.1216
+                ],
+                "hex": "#201D1F"
+              }
+            },
+            "950": {
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.0824,
+                  0.0667,
+                  0.0784
+                ],
+                "hex": "#151114"
+              }
+            },
+            "$type": "color"
+          }
+        },
+        "font": {
+          "family": {
+            "$type": "fontFamily",
+            "title": {
+              "$value": [
+                "Iowan Old Style",
+                "Palatino Linotype",
+                "Palatino",
+                "Georgia",
+                "serif"
+              ]
+            }
+          }
+        },
+        "radius": {
+          "$type": "dimension",
+          "control": {
+            "$value": {
+              "value": 4,
+              "unit": "px"
+            }
+          },
+          "card": {
+            "$value": {
+              "value": 6,
+              "unit": "px"
+            }
+          },
+          "pill": {
+            "$value": {
+              "value": 6,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Card",
+      "group": "layout",
+      "agent": true,
+      "purpose": {
+        "es": "Agrupa lo que pertenece a un mismo tema.",
+        "en": "Groups what belongs to one topic."
+      },
+      "a2ui": "Card",
+      "props": {
+        "title": {
+          "type": "text",
+          "description": {
+            "es": "El tema, en pocas palabras.",
+            "en": "The topic, in a few words."
+          }
+        },
+        "children": {
+          "type": "children",
+          "required": true,
+          "description": {
+            "es": "Las piezas que van dentro.",
+            "en": "The pieces inside."
+          }
+        }
+      },
+      "composition": {
+        "allowedParents": [
+          "Column",
+          "Row"
+        ]
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando hay dos o más temas en la misma vista.",
+            "en": "When a view holds two or more topics."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para separar una sola idea del resto.",
+              "en": "To set a single idea apart."
+            },
+            "instead": "Column"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Con título, es una región con nombre.",
+          "en": "With a title, it is a named region."
+        }
+      ],
+      "example": {
+        "title": {
+          "es": "Estación Mercado",
+          "en": "Market station"
+        }
+      }
+    },
+    {
+      "name": "Column",
+      "group": "layout",
+      "agent": true,
+      "purpose": {
+        "es": "Apila piezas de arriba abajo, en el orden en que se leen.",
+        "en": "Stacks pieces top to bottom, in reading order."
+      },
+      "a2ui": "Column",
+      "props": {
+        "children": {
+          "type": "children",
+          "required": true,
+          "description": {
+            "es": "Las piezas que van dentro.",
+            "en": "The pieces inside."
+          }
+        },
+        "spacing": {
+          "type": "enum",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "default": "md",
+          "description": {
+            "es": "Aire entre las piezas.",
+            "en": "Space between pieces."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Para casi toda respuesta: primero la respuesta, después la evidencia.",
+            "en": "For almost any answer: the answer first, the evidence after."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Cuando dos piezas se comparan de un vistazo.",
+              "en": "When two pieces are compared at a glance."
+            },
+            "instead": "Row"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "El orden visual es el mismo del documento.",
+          "en": "Visual order matches document order."
+        }
+      ]
+    },
+    {
+      "name": "Divider",
+      "group": "layout",
+      "agent": true,
+      "purpose": {
+        "es": "Una línea entre dos temas que se siguen.",
+        "en": "A line between two consecutive topics."
+      },
+      "a2ui": "Divider",
+      "props": {},
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando el espacio solo no alcanza para separar.",
+            "en": "When space alone does not separate enough."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Entre todas las piezas de una lista.",
+              "en": "Between every piece of a list."
+            },
+            "instead": "Column"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Decorativa: no se anuncia.",
+          "en": "Decorative: not announced."
+        }
+      ]
+    },
+    {
+      "name": "Row",
+      "group": "layout",
+      "agent": true,
+      "purpose": {
+        "es": "Pone piezas lado a lado; en pantallas angostas pasa a columna.",
+        "en": "Places pieces side by side; on narrow screens it becomes a column."
+      },
+      "a2ui": "Row",
+      "props": {
+        "children": {
+          "type": "children",
+          "required": true,
+          "description": {
+            "es": "Las piezas que van dentro.",
+            "en": "The pieces inside."
+          }
+        },
+        "spacing": {
+          "type": "enum",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "default": "md",
+          "description": {
+            "es": "Aire entre las piezas.",
+            "en": "Space between pieces."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Para dos o tres piezas del mismo peso.",
+            "en": "For two or three pieces of equal weight."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para una fila de cifras.",
+              "en": "For a row of figures."
+            },
+            "instead": "KpiStrip"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Al angostarse conserva el orden de lectura.",
+          "en": "Keeps reading order when it narrows."
+        }
+      ]
+    },
+    {
+      "name": "Icon",
+      "group": "content",
+      "agent": false,
+      "purpose": {
+        "es": "Un dibujo que acompaña a una palabra.",
+        "en": "A drawing that goes with a word."
+      },
+      "a2ui": "Icon",
+      "props": {
+        "name": {
+          "type": "enum",
+          "values": [
+            "arrow-right",
+            "arrow-up",
+            "bike",
+            "bookmark",
+            "check",
+            "chevron-down",
+            "chevron-left",
+            "chevron-right",
+            "close",
+            "edit",
+            "external",
+            "info",
+            "minus",
+            "plus",
+            "refresh",
+            "search",
+            "settings",
+            "stop",
+            "trash",
+            "undo",
+            "warning"
+          ],
+          "required": true,
+          "description": {
+            "es": "El dibujo, de un conjunto cerrado.",
+            "en": "The drawing, from a closed set."
+          }
+        },
+        "size": {
+          "type": "enum",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "default": "md",
+          "description": {
+            "es": "16, 20 o 24 px.",
+            "en": "16, 20 or 24 px."
+          }
+        },
+        "label": {
+          "type": "string",
+          "description": {
+            "es": "Solo si el dibujo va sin texto al lado.",
+            "en": "Only when there is no text next to it."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Para reconocer más rápido una acción que ya tiene nombre.",
+            "en": "To recognize faster an action that already has a name."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Como única señal de un estado.",
+              "en": "As the only sign of a state."
+            },
+            "instead": "StatusTag"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Sin label se oculta al lector de pantalla.",
+          "en": "Without label it is hidden from screen readers."
+        }
+      ],
+      "example": {
+        "name": "bike"
+      }
+    },
+    {
+      "name": "Link",
+      "group": "content",
+      "agent": false,
+      "purpose": {
+        "es": "Lleva a otro lugar.",
+        "en": "Goes somewhere else."
+      },
+      "props": {
+        "label": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "A dónde lleva.",
+            "en": "Where it goes."
+          }
+        },
+        "href": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "La dirección.",
+            "en": "The address."
+          }
+        },
+        "external": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "Abre otro sitio y lo avisa.",
+            "en": "Opens another site and says so."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Para ir a una página.",
+            "en": "To go to a page."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para hacer algo en esta página.",
+              "en": "To do something on this page."
+            },
+            "instead": "Button"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Subrayado siempre; si sale del sitio, lo dice.",
+          "en": "Always underlined; if it leaves the site, it says so."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Ver el informe",
+          "en": "See the report"
+        },
+        "href": "#"
+      }
+    },
+    {
+      "name": "StatusTag",
+      "group": "content",
+      "agent": true,
+      "purpose": {
+        "es": "El estado de una cosa, en una palabra.",
+        "en": "The state of one thing, in a word."
+      },
+      "props": {
+        "label": {
+          "type": "text",
+          "required": true,
+          "description": {
+            "es": "El estado, escrito.",
+            "en": "The state, in words."
+          }
+        },
+        "tone": {
+          "type": "enum",
+          "values": [
+            "neutral",
+            "success",
+            "warning",
+            "error"
+          ],
+          "default": "neutral",
+          "description": {
+            "es": "Lo normal va en neutral.",
+            "en": "Normal goes in neutral."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando el estado cambia lo que alguien debe hacer.",
+            "en": "When the state changes what someone should do."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para contar o filtrar.",
+              "en": "To count or filter."
+            },
+            "instead": "Selector"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "El color nunca va solo: siempre hay palabra.",
+          "en": "Color never stands alone: there is always a word."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Casi vacía",
+          "en": "Almost empty"
+        },
+        "tone": "warning"
+      }
+    },
+    {
+      "name": "Text",
+      "group": "content",
+      "agent": true,
+      "purpose": {
+        "es": "Título, explicación o nota.",
+        "en": "A title, an explanation or a note."
+      },
+      "a2ui": "Text",
+      "props": {
+        "text": {
+          "type": "text",
+          "required": true,
+          "description": {
+            "es": "Lo que se lee.",
+            "en": "What is read."
+          }
+        },
+        "variant": {
+          "type": "enum",
+          "values": [
+            "title",
+            "subtitle",
+            "body",
+            "caption"
+          ],
+          "default": "body",
+          "description": {
+            "es": "El papel del texto, no su tamaño.",
+            "en": "The role of the text, not its size."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Para responder con palabras antes de mostrar datos.",
+            "en": "To answer in words before showing data."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para una cifra que hay que mirar primero.",
+              "en": "For a figure that must be seen first."
+            },
+            "instead": "MetricCard"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "title y subtitle son encabezados reales.",
+          "en": "title and subtitle are real headings."
+        }
+      ],
+      "example": {
+        "text": {
+          "es": "Las estaciones del centro se vacían antes de las nueve.",
+          "en": "The downtown stations run empty before nine."
+        }
+      }
+    },
+    {
+      "name": "Button",
+      "group": "actions",
+      "agent": true,
+      "purpose": {
+        "es": "Hace algo, y dice qué.",
+        "en": "Does something, and says what."
+      },
+      "a2ui": "Button",
+      "props": {
+        "label": {
+          "type": "text",
+          "required": true,
+          "description": {
+            "es": "Verbo y objeto.",
+            "en": "Verb and object."
+          }
+        },
+        "variant": {
+          "type": "enum",
+          "values": [
+            "primary",
+            "secondary",
+            "ghost",
+            "danger"
+          ],
+          "default": "primary",
+          "description": {
+            "es": "Un solo primary por vista.",
+            "en": "One primary per view."
+          }
+        },
+        "size": {
+          "type": "enum",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "default": "md",
+          "only": "react",
+          "description": {
+            "es": "36, 44 o 52 px de alto.",
+            "en": "36, 44 or 52 px tall."
+          }
+        },
+        "iconStart": {
+          "type": "icon",
+          "only": "react",
+          "description": {
+            "es": "Dibujo antes del texto.",
+            "en": "Drawing before the text."
+          }
+        },
+        "busy": {
+          "type": "boolean",
+          "default": false,
+          "only": "react",
+          "description": {
+            "es": "Trabajando: no acepta otro toque.",
+            "en": "Working: takes no other press."
+          }
+        },
+        "disabled": {
+          "type": "boolean",
+          "default": false,
+          "only": "react",
+          "description": {
+            "es": "Con el motivo escrito al lado.",
+            "en": "With the reason written next to it."
+          }
+        },
+        "action": {
+          "type": "action",
+          "required": true,
+          "only": "agent",
+          "description": {
+            "es": "Una acción de la lista cerrada.",
+            "en": "An action from the closed list."
+          }
+        },
+        "onClick": {
+          "type": "callback",
+          "ts": "() => void",
+          "only": "react",
+          "description": {
+            "es": "Qué pasa al apretarlo.",
+            "en": "What happens when pressed."
+          }
+        }
+      },
+      "states": [
+        "default",
+        "hover",
+        "focus",
+        "busy",
+        "disabled"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Para una acción que la persona entiende sin leer nada más.",
+            "en": "For an action people understand without reading anything else."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para cambiar datos desde una respuesta del agente.",
+              "en": "To change data from an agent answer."
+            },
+            "instead": "Proposal"
+          },
+          {
+            "when": {
+              "es": "Para ir a otra página.",
+              "en": "To go to another page."
+            },
+            "instead": "Link"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Mientras trabaja sigue enfocable y lo anuncia.",
+          "en": "Stays focusable while working, and announces it."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Guardar cambios",
+          "en": "Save changes"
+        }
+      }
+    },
+    {
+      "name": "IconButton",
+      "group": "actions",
+      "agent": false,
+      "purpose": {
+        "es": "Una acción conocida, sin texto a la vista.",
+        "en": "A familiar action with no visible text."
+      },
+      "props": {
+        "label": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "El nombre que se anuncia.",
+            "en": "The name that is announced."
+          }
+        },
+        "icon": {
+          "type": "icon",
+          "required": true,
+          "description": {
+            "es": "El dibujo.",
+            "en": "The drawing."
+          }
+        },
+        "size": {
+          "type": "enum",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "default": "md",
+          "description": {
+            "es": "36, 44 o 52 px.",
+            "en": "36, 44 or 52 px."
+          }
+        },
+        "disabled": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "No disponible.",
+            "en": "Not available."
+          }
+        },
+        "onClick": {
+          "type": "callback",
+          "ts": "() => void",
+          "description": {
+            "es": "Qué pasa al apretarlo.",
+            "en": "What happens when pressed."
+          }
+        }
+      },
+      "states": [
+        "default",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Para cerrar, quitar o buscar, donde el dibujo basta.",
+            "en": "To close, remove or search, where the drawing is enough."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Cuando alguien podría dudar qué hace.",
+              "en": "When someone might wonder what it does."
+            },
+            "instead": "Button"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "El nombre es obligatorio.",
+          "en": "The name is mandatory."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Cerrar",
+          "en": "Close"
+        },
+        "icon": "close"
+      }
+    },
+    {
+      "name": "Checkbox",
+      "group": "input",
+      "agent": false,
+      "purpose": {
+        "es": "Sí o no, sobre una cosa.",
+        "en": "Yes or no, about one thing."
+      },
+      "a2ui": "CheckBox",
+      "props": {
+        "label": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "Lo que se acepta o se activa.",
+            "en": "What is accepted or turned on."
+          }
+        },
+        "checked": {
+          "type": "boolean",
+          "required": true,
+          "description": {
+            "es": "Marcado.",
+            "en": "Checked."
+          }
+        },
+        "onChange": {
+          "type": "callback",
+          "ts": "(checked: boolean) => void",
+          "required": true,
+          "description": {
+            "es": "Recibe el valor nuevo.",
+            "en": "Receives the new value."
+          }
+        },
+        "hint": {
+          "type": "string",
+          "description": {
+            "es": "Una aclaración.",
+            "en": "A clarification."
+          }
+        },
+        "disabled": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "No disponible.",
+            "en": "Not available."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Para opciones que no dependen entre sí.",
+            "en": "For options that do not depend on each other."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para elegir una entre varias.",
+              "en": "To choose one of several."
+            },
+            "instead": "Selector"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "El texto también se puede tocar.",
+          "en": "The text can be pressed too."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Avisarme cuando quede vacía",
+          "en": "Tell me when it runs empty"
+        }
+      }
+    },
+    {
+      "name": "Selector",
+      "group": "input",
+      "agent": false,
+      "purpose": {
+        "es": "Elegir una opción entre pocas.",
+        "en": "Choose one of a few options."
+      },
+      "a2ui": "ChoicePicker",
+      "props": {
+        "label": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "Qué se elige.",
+            "en": "What is being chosen."
+          }
+        },
+        "options": {
+          "type": "list",
+          "ts": "{ value: string; label: string }[]",
+          "required": true,
+          "description": {
+            "es": "Valor y texto de cada opción.",
+            "en": "Value and text of each option."
+          }
+        },
+        "value": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "La elegida.",
+            "en": "The chosen one."
+          }
+        },
+        "onChange": {
+          "type": "callback",
+          "ts": "(value: string) => void",
+          "required": true,
+          "description": {
+            "es": "Recibe el valor elegido.",
+            "en": "Receives the chosen value."
+          }
+        },
+        "variant": {
+          "type": "enum",
+          "values": [
+            "segmented",
+            "menu"
+          ],
+          "default": "segmented",
+          "description": {
+            "es": "segmented hasta cuatro; menu con más.",
+            "en": "segmented up to four; menu beyond."
+          }
+        },
+        "hideLabel": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "Esconde la etiqueta a la vista, no al lector.",
+            "en": "Hides the label visually, not from readers."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando ver las opciones ayuda a decidir.",
+            "en": "When seeing the options helps decide."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para prender o apagar algo.",
+              "en": "To turn something on or off."
+            },
+            "instead": "Checkbox"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "segmented son radios reales: flechas para moverse.",
+          "en": "segmented is made of real radios: arrows to move."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Periodo",
+          "en": "Period"
+        }
+      }
+    },
+    {
+      "name": "TextInput",
+      "group": "input",
+      "agent": false,
+      "purpose": {
+        "es": "Una respuesta corta, escrita.",
+        "en": "A short written answer."
+      },
+      "a2ui": "TextField",
+      "props": {
+        "label": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "Qué se pide.",
+            "en": "What is asked."
+          }
+        },
+        "value": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "El texto actual.",
+            "en": "The current text."
+          }
+        },
+        "onChange": {
+          "type": "callback",
+          "ts": "(value: string) => void",
+          "required": true,
+          "description": {
+            "es": "Recibe el texto nuevo.",
+            "en": "Receives the new text."
+          }
+        },
+        "type": {
+          "type": "enum",
+          "values": [
+            "text",
+            "email",
+            "search",
+            "number"
+          ],
+          "default": "text",
+          "description": {
+            "es": "Elige el teclado del teléfono.",
+            "en": "Chooses the phone keyboard."
+          }
+        },
+        "placeholder": {
+          "type": "string",
+          "description": {
+            "es": "Un ejemplo, nunca la etiqueta.",
+            "en": "An example, never the label."
+          }
+        },
+        "hint": {
+          "type": "string",
+          "description": {
+            "es": "Ayuda antes de escribir.",
+            "en": "Help before typing."
+          }
+        },
+        "error": {
+          "type": "string",
+          "description": {
+            "es": "Qué corregir.",
+            "en": "What to fix."
+          }
+        },
+        "required": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "Hay que llenarlo.",
+            "en": "Must be filled in."
+          }
+        },
+        "disabled": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "No disponible.",
+            "en": "Not available."
+          }
+        }
+      },
+      "states": [
+        "default",
+        "focus",
+        "error",
+        "disabled"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Para un dato que solo la persona conoce.",
+            "en": "For something only the person knows."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Con seis opciones o menos.",
+              "en": "With six options or fewer."
+            },
+            "instead": "Selector"
+          },
+          {
+            "when": {
+              "es": "Para conversar con el agente.",
+              "en": "To talk to the agent."
+            },
+            "instead": "Composer"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "La etiqueta siempre está a la vista; el error se une al campo.",
+          "en": "The label is always visible; the error is tied to the field."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Nombre de la estación",
+          "en": "Station name"
+        },
+        "placeholder": {
+          "es": "Estación Mercado",
+          "en": "Market station"
+        }
+      }
+    },
+    {
+      "name": "Chart",
+      "group": "data",
+      "agent": true,
+      "purpose": {
+        "es": "Una serie: cómo evoluciona o cómo se compara.",
+        "en": "One series: how it changes or how it compares."
+      },
+      "props": {
+        "title": {
+          "type": "text",
+          "required": true,
+          "description": {
+            "es": "Qué se está mirando.",
+            "en": "What you are looking at."
+          }
+        },
+        "kind": {
+          "type": "enum",
+          "values": [
+            "line",
+            "bar"
+          ],
+          "required": true,
+          "description": {
+            "es": "line para tiempo; bar para comparar.",
+            "en": "line for time; bar to compare."
+          }
+        },
+        "data": {
+          "type": "rows",
+          "required": true,
+          "description": {
+            "es": "Las filas.",
+            "en": "The rows."
+          }
+        },
+        "xKey": {
+          "type": "key",
+          "required": true,
+          "description": {
+            "es": "La columna de las categorías.",
+            "en": "The category column."
+          }
+        },
+        "yKey": {
+          "type": "key",
+          "required": true,
+          "description": {
+            "es": "La columna de las cifras.",
+            "en": "The figures column."
+          }
+        },
+        "summary": {
+          "type": "text",
+          "required": true,
+          "description": {
+            "es": "La conclusión, en una frase.",
+            "en": "The takeaway, in one sentence."
+          }
+        }
+      },
+      "states": [
+        "data",
+        "empty"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando la forma dice más que las cifras.",
+            "en": "When the shape says more than the figures."
+          },
+          {
+            "es": "Para comparar partes de un total, con barras: la longitud se compara mejor que el ángulo.",
+            "en": "To compare parts of a whole, as bars: length compares better than angle."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Cuando hace falta el dato exacto.",
+              "en": "When the exact value matters."
+            },
+            "instead": "DataTable"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Trae la misma información en tabla, a un toque.",
+          "en": "Carries the same information as a table, one press away."
+        }
+      ],
+      "example": {
+        "title": {
+          "es": "Viajes por día",
+          "en": "Trips per day"
+        },
+        "kind": "line",
+        "xKey": "label",
+        "yKey": "value",
+        "summary": {
+          "es": "El sábado fue el día con más viajes.",
+          "en": "Saturday had the most trips."
+        }
+      }
+    },
+    {
+      "name": "DataTable",
+      "group": "data",
+      "agent": true,
+      "purpose": {
+        "es": "Filas para comparar con exactitud.",
+        "en": "Rows to compare exactly."
+      },
+      "props": {
+        "caption": {
+          "type": "text",
+          "required": true,
+          "description": {
+            "es": "Qué muestra la tabla.",
+            "en": "What the table shows."
+          }
+        },
+        "columns": {
+          "type": "columns",
+          "required": true,
+          "description": {
+            "es": "Clave, texto y formato de cada columna.",
+            "en": "Key, text and format of each column."
+          }
+        },
+        "rows": {
+          "type": "rows",
+          "required": true,
+          "description": {
+            "es": "Las filas.",
+            "en": "The rows."
+          }
+        }
+      },
+      "states": [
+        "data",
+        "empty"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando la persona va a buscar un dato puntual.",
+            "en": "When someone will look for a specific value."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Con una sola fila.",
+              "en": "With a single row."
+            },
+            "instead": "KpiStrip"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Se desplaza dentro de su marco, también con teclado.",
+          "en": "Scrolls inside its frame, keyboard included."
+        }
+      ],
+      "example": {
+        "caption": {
+          "es": "Estaciones con menos bicicletas",
+          "en": "Stations with the fewest bikes"
+        }
+      }
+    },
+    {
+      "name": "KpiStrip",
+      "group": "data",
+      "agent": true,
+      "purpose": {
+        "es": "De dos a cuatro cifras que se leen juntas.",
+        "en": "Two to four figures read together."
+      },
+      "props": {
+        "children": {
+          "type": "children",
+          "required": true,
+          "description": {
+            "es": "Solo MetricCard.",
+            "en": "MetricCard only."
+          }
+        }
+      },
+      "composition": {
+        "allowedChildren": [
+          "MetricCard"
+        ]
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Para «¿cómo vamos?».",
+            "en": "For “how are we doing?”."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Con cinco cifras o más.",
+              "en": "With five figures or more."
+            },
+            "instead": "DataTable"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Es una lista: el lector dice cuántas hay.",
+          "en": "It is a list: readers say how many there are."
+        }
+      ]
+    },
+    {
+      "name": "MetricCard",
+      "group": "data",
+      "agent": true,
+      "purpose": {
+        "es": "Una cifra con su unidad y contra qué se compara.",
+        "en": "One figure with its unit and what it is compared to."
+      },
+      "props": {
+        "label": {
+          "type": "text",
+          "required": true,
+          "description": {
+            "es": "Qué mide, con su unidad.",
+            "en": "What it measures, with its unit."
+          }
+        },
+        "value": {
+          "type": "value",
+          "required": true,
+          "description": {
+            "es": "La cifra, ya con formato.",
+            "en": "The figure, already formatted."
+          }
+        },
+        "delta": {
+          "type": "value",
+          "description": {
+            "es": "El cambio.",
+            "en": "The change."
+          }
+        },
+        "comparison": {
+          "type": "text",
+          "description": {
+            "es": "Contra qué se compara.",
+            "en": "What it is compared to."
+          }
+        },
+        "tone": {
+          "type": "enum",
+          "values": [
+            "neutral",
+            "success",
+            "error"
+          ],
+          "default": "neutral",
+          "description": {
+            "es": "Si el cambio es bueno o malo.",
+            "en": "Whether the change is good or bad."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando una sola cifra responde la pregunta.",
+            "en": "When a single figure answers the question."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para ver cómo cambió en el tiempo.",
+              "en": "To see how it changed over time."
+            },
+            "instead": "Chart"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "La cifra y su etiqueta se leen juntas.",
+          "en": "The figure and its label are read together."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Viajes",
+          "en": "Trips"
+        },
+        "value": {
+          "es": "4.820",
+          "en": "4,820"
+        },
+        "delta": {
+          "es": "+8 %",
+          "en": "+8%"
+        },
+        "comparison": {
+          "es": "frente a la semana pasada",
+          "en": "vs. last week"
+        },
+        "tone": "success"
+      }
+    },
+    {
+      "name": "SourceNote",
+      "group": "data",
+      "agent": true,
+      "purpose": {
+        "es": "De dónde salen las cifras y de cuándo son.",
+        "en": "Where the figures come from and when."
+      },
+      "props": {
+        "source": {
+          "type": "text",
+          "required": true,
+          "description": {
+            "es": "El sistema o el informe.",
+            "en": "The system or report."
+          }
+        },
+        "period": {
+          "type": "text",
+          "description": {
+            "es": "Qué días cubre.",
+            "en": "Which days it covers."
+          }
+        },
+        "updatedAt": {
+          "type": "value",
+          "description": {
+            "es": "La última actualización.",
+            "en": "The last update."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Siempre que una respuesta muestre cifras.",
+            "en": "Whenever an answer shows figures."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para explicar la respuesta.",
+              "en": "To explain the answer."
+            },
+            "instead": "Text"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Es texto corriente, no un tooltip.",
+          "en": "It is plain text, not a tooltip."
+        }
+      ],
+      "example": {
+        "source": {
+          "es": "Registro de viajes",
+          "en": "Trip log"
+        },
+        "period": {
+          "es": "14 al 20 de diciembre",
+          "en": "December 14 to 20"
+        }
+      }
+    },
+    {
+      "name": "Branches",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Las versiones de un mismo mensaje, sin perder ninguna.",
+        "en": "The versions of one message, without losing any."
+      },
+      "props": {
+        "label": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "Qué se está comparando.",
+            "en": "What is being compared."
+          }
+        },
+        "count": {
+          "type": "number",
+          "required": true,
+          "description": {
+            "es": "Cuántas versiones hay.",
+            "en": "How many versions there are."
+          }
+        },
+        "index": {
+          "type": "number",
+          "required": true,
+          "description": {
+            "es": "La versión visible, desde 0.",
+            "en": "The visible version, from 0."
+          }
+        },
+        "onSelect": {
+          "type": "callback",
+          "ts": "(index: number) => void",
+          "only": "react",
+          "required": true,
+          "description": {
+            "es": "La versión que se quiere ver.",
+            "en": "The version to be seen."
+          }
+        },
+        "children": {
+          "type": "children",
+          "required": true,
+          "description": {
+            "es": "La versión visible.",
+            "en": "The visible version."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando la persona edita una pregunta o pide otra respuesta y quiere conservar la anterior.",
+            "en": "When the person edits a question or asks for another answer and wants to keep the previous one."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para volver atrás todo un trabajo.",
+              "en": "To take a whole piece of work back."
+            },
+            "instead": "Checkpoint"
+          },
+          {
+            "when": {
+              "es": "Para elegir entre opciones distintas.",
+              "en": "To choose between different options."
+            },
+            "instead": "Selector"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Al cambiar, el lector de pantalla oye qué versión se ve.",
+          "en": "On change, screen readers hear which version is shown."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Respuesta",
+          "en": "Answer"
+        },
+        "count": 3,
+        "index": 0
+      }
+    },
+    {
+      "name": "ChatMessage",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Lo que dijo cada parte.",
+        "en": "What each side said."
+      },
+      "props": {
+        "from": {
+          "type": "enum",
+          "values": [
+            "user",
+            "agent"
+          ],
+          "required": true,
+          "description": {
+            "es": "La persona va en burbuja; el agente, sin ella.",
+            "en": "The person gets a bubble; the agent does not."
+          }
+        },
+        "children": {
+          "type": "children",
+          "required": true,
+          "description": {
+            "es": "Texto o una respuesta con piezas.",
+            "en": "Text or an answer made of pieces."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "En toda conversación, en orden.",
+            "en": "In every conversation, in order."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para avisar que algo se guardó.",
+              "en": "To say that something was saved."
+            },
+            "instead": "Toast"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Dice quién habla aunque no se vea.",
+          "en": "Says who is speaking even if not visible."
+        }
+      ],
+      "example": {
+        "from": "user"
+      }
+    },
+    {
+      "name": "Checkpoint",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Un punto guardado del trabajo al que se puede volver.",
+        "en": "A saved point of the work you can go back to."
+      },
+      "props": {
+        "label": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "Qué había en ese punto.",
+            "en": "What was there at that point."
+          }
+        },
+        "detail": {
+          "type": "string",
+          "description": {
+            "es": "Cuándo se guardó o qué incluye.",
+            "en": "When it was saved or what it includes."
+          }
+        },
+        "status": {
+          "type": "enum",
+          "values": [
+            "saved",
+            "restored"
+          ],
+          "default": "saved",
+          "description": {
+            "es": "Si se volvió a este punto.",
+            "en": "Whether the work went back to this point."
+          }
+        },
+        "onRestore": {
+          "type": "callback",
+          "ts": "() => void",
+          "only": "react",
+          "required": true,
+          "description": {
+            "es": "Vuelve a este punto.",
+            "en": "Goes back to this point."
+          }
+        },
+        "onRedo": {
+          "type": "callback",
+          "ts": "() => void",
+          "only": "react",
+          "description": {
+            "es": "Recupera lo que venía después.",
+            "en": "Brings back what came after."
+          }
+        }
+      },
+      "states": [
+        "saved",
+        "restored"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Antes de que el agente cambie varias cosas a la vez.",
+            "en": "Before the agent changes several things at once."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para deshacer un solo cambio aprobado.",
+              "en": "To undo a single approved change."
+            },
+            "instead": "Proposal"
+          },
+          {
+            "when": {
+              "es": "Para comparar versiones de un mensaje.",
+              "en": "To compare versions of a message."
+            },
+            "instead": "Branches"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "El botón es el mismo antes y después: el foco no se pierde.",
+          "en": "The button is the same before and after: focus is not lost."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Antes de mover las bicicletas",
+          "en": "Before moving the bikes"
+        },
+        "detail": {
+          "es": "Hoy, 8:40",
+          "en": "Today, 8:40"
+        }
+      }
+    },
+    {
+      "name": "CitedText",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Una respuesta donde cada afirmación muestra de dónde sale.",
+        "en": "An answer where each claim shows where it comes from."
+      },
+      "props": {
+        "parts": {
+          "type": "list",
+          "ts": "{ text: string; cite?: string[] }[]",
+          "required": true,
+          "description": {
+            "es": "El texto por partes; `cite` lleva los id de sus fuentes.",
+            "en": "The text in parts; `cite` holds the ids of its sources."
+          }
+        },
+        "sources": {
+          "type": "list",
+          "ts": "{ id: string; title: string; url?: string; snippet?: string }[]",
+          "required": true,
+          "description": {
+            "es": "Las fuentes, en el orden en que se numeran.",
+            "en": "The sources, in the order they are numbered."
+          }
+        }
+      },
+      "states": [
+        "open"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando la persona va a decidir con la respuesta y necesita comprobarla.",
+            "en": "When the person will decide with the answer and needs to check it."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Cuando todo sale de una sola fuente.",
+              "en": "When everything comes from a single source."
+            },
+            "instead": "SourceNote"
+          },
+          {
+            "when": {
+              "es": "Para listar fuentes sin unirlas a una frase.",
+              "en": "To list sources without tying them to a sentence."
+            },
+            "instead": "SourceList"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Cada número es un botón que dice el nombre de su fuente.",
+          "en": "Each number is a button that says the name of its source."
+        },
+        {
+          "es": "Una cita sin fuente conocida no se dibuja.",
+          "en": "A citation with no known source is not drawn."
+        }
+      ]
+    },
+    {
+      "name": "Composer",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "El campo donde se le escribe al agente.",
+        "en": "The field where people write to the agent."
+      },
+      "props": {
+        "label": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "El nombre del campo.",
+            "en": "The name of the field."
+          }
+        },
+        "ideas": {
+          "type": "list",
+          "ts": "string[]",
+          "description": {
+            "es": "Ejemplos que rotan mientras está vacío.",
+            "en": "Examples that rotate while it is empty."
+          }
+        },
+        "busy": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "El agente trabaja: el botón detiene.",
+            "en": "The agent is working: the button stops it."
+          }
+        },
+        "onSend": {
+          "type": "callback",
+          "ts": "(text: string) => void",
+          "required": true,
+          "description": {
+            "es": "Recibe lo escrito.",
+            "en": "Receives the text."
+          }
+        },
+        "onStop": {
+          "type": "callback",
+          "ts": "() => void",
+          "description": {
+            "es": "Detiene la respuesta.",
+            "en": "Stops the answer."
+          }
+        }
+      },
+      "states": [
+        "empty",
+        "typing",
+        "busy"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Uno por conversación, siempre en el mismo lugar.",
+            "en": "One per conversation, always in the same place."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para pedir un dato con forma fija.",
+              "en": "To ask for a value with a fixed shape."
+            },
+            "instead": "TextInput"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Enter envía, Mayús+Enter baja de línea, y las ideas se detienen al enfocarlo. Al enviar o detener, el foco vuelve al campo.",
+          "en": "Enter sends, Shift+Enter breaks the line, and ideas stop on focus. After sending or stopping, focus returns to the field."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Pregúntale al agente",
+          "en": "Ask the agent"
+        }
+      }
+    },
+    {
+      "name": "Followups",
+      "group": "conversation",
+      "agent": true,
+      "purpose": {
+        "es": "Hasta tres preguntas para seguir.",
+        "en": "Up to three questions to go on."
+      },
+      "props": {
+        "items": {
+          "type": "texts",
+          "required": true,
+          "max": 3,
+          "description": {
+            "es": "Preguntas cortas, escritas como las diría la persona.",
+            "en": "Short questions, worded the way the person would."
+          }
+        },
+        "onSelect": {
+          "type": "callback",
+          "ts": "(text: string) => void",
+          "only": "react",
+          "description": {
+            "es": "Recibe la pregunta elegida.",
+            "en": "Receives the chosen question."
+          }
+        }
+      },
+      "composition": {
+        "allowedParents": [
+          "Column",
+          "Surface"
+        ]
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Al final de una respuesta, si hay un paso natural.",
+            "en": "At the end of an answer, if there is a natural next step."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para una acción que cambia datos.",
+              "en": "For an action that changes data."
+            },
+            "instead": "Proposal"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Son botones dentro de una lista con nombre.",
+          "en": "They are buttons inside a named list."
+        }
+      ]
+    },
+    {
+      "name": "Memory",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Lo que el agente recuerda de ti, para corregirlo u olvidarlo.",
+        "en": "What the agent remembers about you, to correct it or forget it."
+      },
+      "props": {
+        "items": {
+          "type": "list",
+          "ts": "{ id: string; text: string; source?: string; forgotten?: boolean }[]",
+          "required": true,
+          "description": {
+            "es": "Los recuerdos. Con `forgotten` se ve tachado y se puede deshacer.",
+            "en": "The memories. With `forgotten` it shows crossed out and can be undone."
+          }
+        },
+        "onEdit": {
+          "type": "callback",
+          "ts": "(id: string, text: string) => void",
+          "only": "react",
+          "required": true,
+          "description": {
+            "es": "Guarda el texto corregido.",
+            "en": "Saves the corrected text."
+          }
+        },
+        "onForget": {
+          "type": "callback",
+          "ts": "(id: string) => void",
+          "only": "react",
+          "required": true,
+          "description": {
+            "es": "Olvida un recuerdo.",
+            "en": "Forgets a memory."
+          }
+        },
+        "onUndo": {
+          "type": "callback",
+          "ts": "(id: string) => void",
+          "only": "react",
+          "required": true,
+          "description": {
+            "es": "Recupera un recuerdo olvidado.",
+            "en": "Brings back a forgotten memory."
+          }
+        }
+      },
+      "states": [
+        "editing",
+        "forgotten",
+        "empty"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando el agente guarda datos entre conversaciones.",
+            "en": "When the agent keeps data between conversations."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para mostrar de dónde sale una respuesta.",
+              "en": "To show where an answer comes from."
+            },
+            "instead": "SourceList"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Olvidar se puede deshacer, y el foco pasa a ese botón.",
+          "en": "Forgetting can be undone, and focus moves to that button."
+        }
+      ]
+    },
+    {
+      "name": "MessageQueue",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Lo que escribiste mientras el agente trabajaba, a la espera de su turno.",
+        "en": "What you wrote while the agent was working, waiting for its turn."
+      },
+      "props": {
+        "messages": {
+          "type": "list",
+          "ts": "{ id: string; text: string }[]",
+          "required": true,
+          "description": {
+            "es": "Los mensajes, en el orden en que se enviarán.",
+            "en": "The messages, in the order they will be sent."
+          }
+        },
+        "onRemove": {
+          "type": "callback",
+          "ts": "(id: string) => void",
+          "only": "react",
+          "required": true,
+          "description": {
+            "es": "Quita un mensaje.",
+            "en": "Removes a message."
+          }
+        },
+        "onEdit": {
+          "type": "callback",
+          "ts": "(id: string, text: string) => void",
+          "only": "react",
+          "description": {
+            "es": "Guarda el texto corregido.",
+            "en": "Saves the corrected text."
+          }
+        },
+        "onMoveUp": {
+          "type": "callback",
+          "ts": "(id: string) => void",
+          "only": "react",
+          "description": {
+            "es": "Sube un mensaje un lugar.",
+            "en": "Moves a message one place up."
+          }
+        },
+        "onSendNow": {
+          "type": "callback",
+          "ts": "(id: string) => void",
+          "only": "react",
+          "description": {
+            "es": "Detiene lo actual y envía este mensaje.",
+            "en": "Stops the current work and sends this message."
+          }
+        }
+      },
+      "states": [
+        "editing"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando la persona puede seguir escribiendo mientras el agente responde.",
+            "en": "When the person can keep writing while the agent answers."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para sugerir preguntas.",
+              "en": "To suggest questions."
+            },
+            "instead": "Followups"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Al quitar o enviar un mensaje, el foco vuelve al título de la cola.",
+          "en": "When a message is removed or sent, focus goes back to the title of the queue."
+        },
+        {
+          "es": "Con la cola vacía la pieza desaparece: la app lleva el foco al campo de texto.",
+          "en": "With an empty queue the piece disappears: the app moves focus to the text field."
+        },
+        {
+          "es": "Todo se hace con botones, sin arrastrar.",
+          "en": "Everything is done with buttons, no dragging."
+        }
+      ]
+    },
+    {
+      "name": "Plan",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Los pasos que el agente va a seguir y por dónde va.",
+        "en": "The steps the agent will follow and where it is now."
+      },
+      "props": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "Qué se quiere lograr.",
+            "en": "What it sets out to achieve."
+          }
+        },
+        "steps": {
+          "type": "list",
+          "ts": "{ id: string; title: string; detail?: string; status: 'pending' | 'running' | 'done' | 'error' }[]",
+          "required": true,
+          "description": {
+            "es": "Los pasos, en orden, con su estado real.",
+            "en": "The steps, in order, with their real status."
+          }
+        },
+        "drafting": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "El plan todavía se está escribiendo.",
+            "en": "The plan is still being written."
+          }
+        }
+      },
+      "states": [
+        "drafting",
+        "running",
+        "done",
+        "error",
+        "open"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando el trabajo tiene varios pasos con nombre y conviene verlos antes de empezar.",
+            "en": "When the work has several named steps and it helps to see them before starting."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para tareas sueltas que se suman sobre la marcha.",
+              "en": "For loose tasks that are added along the way."
+            },
+            "instead": "TaskList"
+          },
+          {
+            "when": {
+              "es": "Para pedir permiso de cambiar datos.",
+              "en": "To ask permission to change data."
+            },
+            "instead": "Proposal"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "El estado de cada paso va escrito, no solo dibujado.",
+          "en": "The status of each step is written, not only drawn."
+        },
+        {
+          "es": "Se pliega solo al terminar, salvo que ya lo hayas tocado.",
+          "en": "Folds itself when done, unless you have already touched it."
+        }
+      ],
+      "example": {
+        "title": {
+          "es": "Repartir bicicletas para la mañana",
+          "en": "Spread bikes for the morning"
+        }
+      }
+    },
+    {
+      "name": "Proposal",
+      "group": "conversation",
+      "agent": true,
+      "purpose": {
+        "es": "Un cambio que solo ocurre si la persona lo aprueba.",
+        "en": "A change that only happens if the person approves it."
+      },
+      "props": {
+        "title": {
+          "type": "text",
+          "required": true,
+          "description": {
+            "es": "Qué va a cambiar.",
+            "en": "What will change."
+          }
+        },
+        "reason": {
+          "type": "text",
+          "required": true,
+          "description": {
+            "es": "Por qué se propone.",
+            "en": "Why it is proposed."
+          }
+        },
+        "changes": {
+          "type": "changes",
+          "required": true,
+          "description": {
+            "es": "De uno a cinco cambios, con antes y después. Todos o ninguno.",
+            "en": "One to five changes, with before and after. All or none."
+          }
+        },
+        "proposalId": {
+          "type": "id",
+          "required": true,
+          "description": {
+            "es": "Una propuesta que la app ya registró. Se muestra y se aplica lo registrado.",
+            "en": "A proposal the app already registered. What is shown and applied is that record."
+          }
+        },
+        "applyAction": {
+          "type": "action",
+          "required": true,
+          "only": "agent",
+          "description": {
+            "es": "apply_proposal.",
+            "en": "apply_proposal."
+          }
+        },
+        "dismissAction": {
+          "type": "action",
+          "required": true,
+          "only": "agent",
+          "description": {
+            "es": "dismiss_proposal.",
+            "en": "dismiss_proposal."
+          }
+        },
+        "status": {
+          "type": "enum",
+          "values": [
+            "pending",
+            "applying",
+            "applied",
+            "dismissed",
+            "undone",
+            "error"
+          ],
+          "default": "pending",
+          "only": "react",
+          "description": {
+            "es": "Lo decide la app, nunca el agente.",
+            "en": "Set by the app, never by the agent."
+          }
+        },
+        "onApply": {
+          "type": "callback",
+          "ts": "() => void",
+          "only": "react",
+          "description": {
+            "es": "La persona aprobó.",
+            "en": "The person approved."
+          }
+        },
+        "onDismiss": {
+          "type": "callback",
+          "ts": "() => void",
+          "only": "react",
+          "description": {
+            "es": "La persona dijo ahora no.",
+            "en": "The person said not now."
+          }
+        },
+        "onUndo": {
+          "type": "callback",
+          "ts": "() => void",
+          "only": "react",
+          "description": {
+            "es": "La persona deshace.",
+            "en": "The person undoes it."
+          }
+        }
+      },
+      "composition": {
+        "allowedParents": [
+          "Column",
+          "Surface"
+        ]
+      },
+      "states": [
+        "pending",
+        "applying",
+        "applied",
+        "dismissed",
+        "undone",
+        "error"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Siempre que el agente quiera cambiar un dato.",
+            "en": "Whenever the agent wants to change data."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para algo que no cambia nada.",
+              "en": "For something that changes nothing."
+            },
+            "instead": "Button"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Al resolverse, el resultado se anuncia y el foco no se pierde.",
+          "en": "When resolved, the result is announced and focus is not lost."
+        }
+      ],
+      "example": {
+        "title": {
+          "es": "Mover 12 bicicletas a Mercado",
+          "en": "Move 12 bikes to Market"
+        },
+        "reason": {
+          "es": "Mercado se vacía antes de las nueve y Parque tiene de sobra.",
+          "en": "Market runs empty before nine and Park has plenty."
+        }
+      }
+    },
+    {
+      "name": "Reasoning",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Qué consultó el agente para responder.",
+        "en": "What the agent consulted to answer."
+      },
+      "props": {
+        "steps": {
+          "type": "list",
+          "ts": "{ id: string; text: string; source?: string }[]",
+          "required": true,
+          "description": {
+            "es": "Los pasos reales, en orden.",
+            "en": "The real steps, in order."
+          }
+        },
+        "running": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "Todavía trabaja.",
+            "en": "Still working."
+          }
+        },
+        "seconds": {
+          "type": "number",
+          "description": {
+            "es": "Cuánto tardó.",
+            "en": "How long it took."
+          }
+        }
+      },
+      "states": [
+        "running",
+        "done",
+        "open"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando saber qué se consultó cambia la confianza.",
+            "en": "When knowing what was consulted changes trust."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para una espera sin pasos.",
+              "en": "For a wait with no steps."
+            },
+            "instead": "ThinkingIndicator"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Se pliega solo al terminar, salvo que ya lo hayas tocado.",
+          "en": "Folds itself when done, unless you have already touched it."
+        }
+      ]
+    },
+    {
+      "name": "SourceList",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Las fuentes de una respuesta, plegadas en una línea.",
+        "en": "The sources of an answer, folded into one line."
+      },
+      "props": {
+        "sources": {
+          "type": "list",
+          "ts": "{ id: string; title: string; url?: string; snippet?: string }[]",
+          "required": true,
+          "description": {
+            "es": "Las fuentes. Solo se enlazan direcciones http o https.",
+            "en": "The sources. Only http or https addresses are linked."
+          }
+        },
+        "defaultOpen": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "Parte abierta.",
+            "en": "Starts open."
+          }
+        }
+      },
+      "states": [
+        "open"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando una respuesta se apoya en dos fuentes o más.",
+            "en": "When an answer rests on two sources or more."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para una sola fuente y su fecha.",
+              "en": "For a single source and its date."
+            },
+            "instead": "SourceNote"
+          },
+          {
+            "when": {
+              "es": "Cuando importa qué frase sale de cada fuente.",
+              "en": "When it matters which sentence comes from each source."
+            },
+            "instead": "CitedText"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "El enlace avisa que abre otro sitio.",
+          "en": "The link says that it opens another site."
+        }
+      ],
+      "example": {
+        "defaultOpen": true
+      }
+    },
+    {
+      "name": "StreamingText",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Una respuesta que se lee mientras llega.",
+        "en": "An answer you can read while it arrives."
+      },
+      "props": {
+        "text": {
+          "type": "text",
+          "required": true,
+          "description": {
+            "es": "Lo recibido hasta ahora.",
+            "en": "What has been received so far."
+          }
+        },
+        "streaming": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "Todavía está llegando.",
+            "en": "It is still arriving."
+          }
+        }
+      },
+      "states": [
+        "streaming",
+        "done"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando la respuesta es larga y conviene empezar a leerla antes de que termine.",
+            "en": "When the answer is long and it helps to start reading before it ends."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para un texto que ya está completo.",
+              "en": "For a text that is already complete."
+            },
+            "instead": "Text"
+          },
+          {
+            "when": {
+              "es": "Mientras no llega ninguna palabra.",
+              "en": "While no word has arrived."
+            },
+            "instead": "TextLoading"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "El lector de pantalla recibe el texto cuando termina, no palabra por palabra.",
+          "en": "Screen readers get the text when it ends, not word by word."
+        },
+        {
+          "es": "Siempre es texto: nunca interpreta marcas.",
+          "en": "It is always text: it never interprets markup."
+        }
+      ],
+      "example": {
+        "text": {
+          "es": "Mercado se vacía antes de las nueve. Parque tiene bicicletas de sobra a esa hora, y queda a diez minutos.",
+          "en": "Market runs empty before nine. Park has bikes to spare at that time, and it is ten minutes away."
+        }
+      }
+    },
+    {
+      "name": "TaskList",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Las tareas del agente: las hechas y las que faltan.",
+        "en": "The agent’s tasks: the ones done and the ones left."
+      },
+      "props": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "El nombre de la lista.",
+            "en": "The name of the list."
+          }
+        },
+        "tasks": {
+          "type": "list",
+          "ts": "{ id: string; text: string; status: 'pending' | 'running' | 'done' | 'error' }[]",
+          "required": true,
+          "description": {
+            "es": "Las tareas. Se pueden sumar mientras trabaja.",
+            "en": "The tasks. More can be added while it works."
+          }
+        }
+      },
+      "states": [
+        "running",
+        "done",
+        "error"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando aparecen tareas nuevas a medida que el agente avanza.",
+            "en": "When new tasks show up as the agent moves on."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Cuando el orden importa y se conoce desde el inicio.",
+              "en": "When the order matters and is known from the start."
+            },
+            "instead": "Plan"
+          },
+          {
+            "when": {
+              "es": "Para que la persona marque opciones.",
+              "en": "For the person to tick options."
+            },
+            "instead": "Checkbox"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "El estado de cada tarea va escrito, no solo dibujado.",
+          "en": "The status of each task is written, not only drawn."
+        }
+      ],
+      "example": {
+        "title": {
+          "es": "Tareas",
+          "en": "Tasks"
+        }
+      }
+    },
+    {
+      "name": "TextLoading",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Una espera corta que dice en qué etapa va.",
+        "en": "A short wait that says which stage it is at."
+      },
+      "props": {
+        "label": {
+          "type": "text",
+          "required": true,
+          "description": {
+            "es": "Qué se espera, para el lector de pantalla. No cambia.",
+            "en": "What is being waited for, for screen readers. It does not change."
+          }
+        },
+        "texts": {
+          "type": "texts",
+          "required": true,
+          "description": {
+            "es": "Las etapas reales, en orden.",
+            "en": "The real stages, in order."
+          }
+        },
+        "current": {
+          "type": "number",
+          "description": {
+            "es": "La etapa en curso, desde 0, según los eventos de la app. Sin ella, avanza sola hasta la última.",
+            "en": "The stage in progress, from 0, following the app’s events. Without it, it moves on its own up to the last one."
+          }
+        },
+        "interval": {
+          "type": "number",
+          "default": 1600,
+          "description": {
+            "es": "Milisegundos entre etapas cuando avanza sola.",
+            "en": "Milliseconds between stages when it moves on its own."
+          }
+        },
+        "showElapsed": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "Muestra los segundos que lleva.",
+            "en": "Shows the seconds so far."
+          }
+        }
+      },
+      "states": [
+        "running"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando la espera es corta y sus etapas se pueden nombrar.",
+            "en": "When the wait is short and its stages can be named."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Cuando la persona necesita revisar cada paso.",
+              "en": "When the person needs to review each step."
+            },
+            "instead": "Reasoning"
+          },
+          {
+            "when": {
+              "es": "Cuando no hay etapas que nombrar.",
+              "en": "When there are no stages to name."
+            },
+            "instead": "ThinkingIndicator"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "El lector de pantalla oye una sola frase, no cada cambio de etapa.",
+          "en": "Screen readers hear a single phrase, not every change of stage."
+        },
+        {
+          "es": "El texto se lee completo en todo momento: la onda solo cambia su tono.",
+          "en": "The text is readable at all times: the wave only changes its tone."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Preparando la respuesta",
+          "en": "Preparing the answer"
+        },
+        "showElapsed": true
+      }
+    },
+    {
+      "name": "ThinkingIndicator",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Dice en qué está el agente mientras esperas.",
+        "en": "Says what the agent is doing while you wait."
+      },
+      "props": {
+        "label": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "La etapa real, en una frase corta.",
+            "en": "The real stage, in a short phrase."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Desde que se envía hasta que aparece algo.",
+            "en": "From sending until something appears."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Cuando hay pasos que mostrar.",
+              "en": "When there are steps to show."
+            },
+            "instead": "Reasoning"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Se anuncia una vez por etapa.",
+          "en": "Announced once per stage."
+        }
+      ],
+      "example": {
+        "label": {
+          "es": "Leyendo los viajes",
+          "en": "Reading the trips"
+        }
+      }
+    },
+    {
+      "name": "ToolCalls",
+      "group": "conversation",
+      "agent": false,
+      "purpose": {
+        "es": "Las consultas que hizo el agente, con su resultado y su tiempo.",
+        "en": "The calls the agent made, with their result and time."
+      },
+      "props": {
+        "calls": {
+          "type": "list",
+          "ts": "{ id: string; label: string; detail?: string; status: 'running' | 'done' | 'error'; result?: string; seconds?: number }[]",
+          "required": true,
+          "description": {
+            "es": "Las consultas reales, en orden. Si una falla, `result` dice qué pasó.",
+            "en": "The real calls, in order. If one fails, `result` says what happened."
+          }
+        }
+      },
+      "states": [
+        "running",
+        "done",
+        "error",
+        "open"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando la persona necesita saber qué sistema se consultó y qué respondió.",
+            "en": "When the person needs to know which system was called and what it answered."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para contar el razonamiento en palabras.",
+              "en": "To tell the reasoning in words."
+            },
+            "instead": "Reasoning"
+          },
+          {
+            "when": {
+              "es": "Cuando falla la respuesta completa.",
+              "en": "When the whole answer fails."
+            },
+            "instead": "ErrorState"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Una consulta con error deja la lista abierta y lo dice con palabras.",
+          "en": "A failed call keeps the list open and says so in words."
+        }
+      ]
+    },
+    {
+      "name": "Dialog",
+      "group": "feedback",
+      "agent": false,
+      "purpose": {
+        "es": "Una decisión que detiene lo demás.",
+        "en": "A decision that stops everything else."
+      },
+      "a2ui": "Modal",
+      "props": {
+        "open": {
+          "type": "boolean",
+          "required": true,
+          "description": {
+            "es": "Está abierto.",
+            "en": "It is open."
+          }
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "La consecuencia.",
+            "en": "The consequence."
+          }
+        },
+        "children": {
+          "type": "children",
+          "required": true,
+          "description": {
+            "es": "La explicación.",
+            "en": "The explanation."
+          }
+        },
+        "confirmLabel": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "El verbo de lo que hará.",
+            "en": "The verb of what it will do."
+          }
+        },
+        "danger": {
+          "type": "boolean",
+          "default": false,
+          "description": {
+            "es": "Borra algo o no se puede deshacer.",
+            "en": "Deletes something or cannot be undone."
+          }
+        },
+        "onConfirm": {
+          "type": "callback",
+          "ts": "() => void",
+          "required": true,
+          "description": {
+            "es": "La persona confirmó.",
+            "en": "The person confirmed."
+          }
+        },
+        "onClose": {
+          "type": "callback",
+          "ts": "() => void",
+          "required": true,
+          "description": {
+            "es": "La persona salió.",
+            "en": "The person left."
+          }
+        }
+      },
+      "states": [
+        "open",
+        "closed"
+      ],
+      "criteria": {
+        "use": [
+          {
+            "es": "Antes de borrar algo que no vuelve.",
+            "en": "Before deleting something that will not come back."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Para un cambio que se puede deshacer.",
+              "en": "For a change that can be undone."
+            },
+            "instead": "Toast"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "El foco entra en la salida segura, queda dentro y vuelve a su origen.",
+          "en": "Focus enters on the safe way out, stays inside and returns to its origin."
+        }
+      ],
+      "example": {
+        "title": {
+          "es": "Vas a borrar la estación Mercado",
+          "en": "You are about to delete Market station"
+        },
+        "confirmLabel": {
+          "es": "Borrar estación",
+          "en": "Delete station"
+        },
+        "danger": true
+      }
+    },
+    {
+      "name": "EmptyState",
+      "group": "feedback",
+      "agent": false,
+      "purpose": {
+        "es": "Todavía no hay nada, y qué hacer para que haya.",
+        "en": "Nothing here yet, and how to change that."
+      },
+      "props": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "Qué falta.",
+            "en": "What is missing."
+          }
+        },
+        "detail": {
+          "type": "string",
+          "description": {
+            "es": "Cómo se llena.",
+            "en": "How it fills up."
+          }
+        },
+        "actionLabel": {
+          "type": "string",
+          "description": {
+            "es": "El primer paso.",
+            "en": "The first step."
+          }
+        },
+        "onAction": {
+          "type": "callback",
+          "ts": "() => void",
+          "description": {
+            "es": "Da el primer paso.",
+            "en": "Takes the first step."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "La primera vez, o cuando una búsqueda no trae nada.",
+            "en": "The first time, or when a search returns nothing."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Cuando el valor es cero: cero también es un dato.",
+              "en": "When the value is zero: zero is data too."
+            },
+            "instead": "MetricCard"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Es texto con una acción, no un dibujo mudo.",
+          "en": "It is text with an action, not a silent drawing."
+        }
+      ],
+      "example": {
+        "title": {
+          "es": "Esta estación aún no tiene viajes",
+          "en": "This station has no trips yet"
+        },
+        "detail": {
+          "es": "Aparecerán aquí desde el primer arriendo.",
+          "en": "They will show up here from the first rental."
+        }
+      }
+    },
+    {
+      "name": "ErrorState",
+      "group": "feedback",
+      "agent": false,
+      "purpose": {
+        "es": "Algo falló, y cómo seguir.",
+        "en": "Something failed, and how to go on."
+      },
+      "props": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "Qué pasó.",
+            "en": "What happened."
+          }
+        },
+        "detail": {
+          "type": "string",
+          "description": {
+            "es": "Qué se conserva o qué hacer.",
+            "en": "What is kept or what to do."
+          }
+        },
+        "onRetry": {
+          "type": "callback",
+          "ts": "() => void",
+          "description": {
+            "es": "Intenta de nuevo.",
+            "en": "Tries again."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "En el lugar exacto donde iba lo que falló.",
+            "en": "Exactly where the failed piece would have been."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Cuando no hay datos, pero nada falló.",
+              "en": "When there is no data, but nothing failed."
+            },
+            "instead": "EmptyState"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Se anuncia al aparecer.",
+          "en": "Announced when it appears."
+        }
+      ],
+      "example": {
+        "title": {
+          "es": "No pudimos leer los viajes",
+          "en": "We could not read the trips"
+        },
+        "detail": {
+          "es": "Tu pregunta sigue aquí. Intenta de nuevo.",
+          "en": "Your question is still here. Try again."
+        }
+      }
+    },
+    {
+      "name": "Skeleton",
+      "group": "feedback",
+      "agent": false,
+      "purpose": {
+        "es": "Guarda el lugar de lo que está cargando.",
+        "en": "Holds the place of what is loading."
+      },
+      "props": {
+        "shape": {
+          "type": "enum",
+          "values": [
+            "text",
+            "card",
+            "chart",
+            "table"
+          ],
+          "default": "text",
+          "description": {
+            "es": "La forma de lo que viene.",
+            "en": "The shape of what is coming."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando ya se sabe qué forma tendrá el contenido.",
+            "en": "When the shape of the content is already known."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Mientras el agente decide qué mostrar.",
+              "en": "While the agent decides what to show."
+            },
+            "instead": "ThinkingIndicator"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "Está quieto y se anuncia una vez como «cargando».",
+          "en": "It stays still and is announced once as “loading”."
+        }
+      ]
+    },
+    {
+      "name": "Toast",
+      "group": "feedback",
+      "agent": false,
+      "purpose": {
+        "es": "Confirma algo que ya pasó.",
+        "en": "Confirms something that already happened."
+      },
+      "props": {
+        "message": {
+          "type": "string",
+          "required": true,
+          "description": {
+            "es": "Qué pasó.",
+            "en": "What happened."
+          }
+        },
+        "tone": {
+          "type": "enum",
+          "values": [
+            "success",
+            "warning",
+            "error"
+          ],
+          "default": "success",
+          "description": {
+            "es": "El resultado.",
+            "en": "The outcome."
+          }
+        },
+        "actionLabel": {
+          "type": "string",
+          "description": {
+            "es": "Una salida, como deshacer.",
+            "en": "A way back, such as undo."
+          }
+        },
+        "onAction": {
+          "type": "callback",
+          "ts": "() => void",
+          "description": {
+            "es": "Qué hace la salida.",
+            "en": "What the way back does."
+          }
+        },
+        "onClose": {
+          "type": "callback",
+          "ts": "() => void",
+          "required": true,
+          "description": {
+            "es": "Cierra el aviso.",
+            "en": "Closes the notice."
+          }
+        }
+      },
+      "criteria": {
+        "use": [
+          {
+            "es": "Cuando el resultado no se ve donde está mirando la persona.",
+            "en": "When the result is not visible where the person is looking."
+          }
+        ],
+        "avoid": [
+          {
+            "when": {
+              "es": "Si hay que decidir algo.",
+              "en": "If something must be decided."
+            },
+            "instead": "Dialog"
+          }
+        ]
+      },
+      "accessibility": [
+        {
+          "es": "No se va solo si trae una acción.",
+          "en": "Does not leave on its own if it carries an action."
+        }
+      ],
+      "example": {
+        "message": {
+          "es": "Estación guardada",
+          "en": "Station saved"
+        }
+      }
+    }
+  ]
+}

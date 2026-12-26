@@ -1,0 +1,82 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Checkbox",
+  "group": "input",
+  "agent": false,
+  "purpose": {
+    "es": "Sí o no, sobre una cosa.",
+    "en": "Yes or no, about one thing."
+  },
+  "a2ui": "CheckBox",
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "Lo que se acepta o se activa.",
+        "en": "What is accepted or turned on."
+      }
+    },
+    "checked": {
+      "type": "boolean",
+      "required": true,
+      "description": {
+        "es": "Marcado.",
+        "en": "Checked."
+      }
+    },
+    "onChange": {
+      "type": "callback",
+      "ts": "(checked: boolean) => void",
+      "required": true,
+      "description": {
+        "es": "Recibe el valor nuevo.",
+        "en": "Receives the new value."
+      }
+    },
+    "hint": {
+      "type": "string",
+      "description": {
+        "es": "Una aclaración.",
+        "en": "A clarification."
+      }
+    },
+    "disabled": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "No disponible.",
+        "en": "Not available."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Para opciones que no dependen entre sí.",
+        "en": "For options that do not depend on each other."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para elegir una entre varias.",
+          "en": "To choose one of several."
+        },
+        "instead": "Selector"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "El texto también se puede tocar.",
+      "en": "The text can be pressed too."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Avisarme cuando quede vacía",
+      "en": "Tell me when it runs empty"
+    }
+  }
+}

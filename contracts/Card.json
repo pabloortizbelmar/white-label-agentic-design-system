@@ -1,0 +1,63 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Card",
+  "group": "layout",
+  "agent": true,
+  "purpose": {
+    "es": "Agrupa lo que pertenece a un mismo tema.",
+    "en": "Groups what belongs to one topic."
+  },
+  "a2ui": "Card",
+  "props": {
+    "title": {
+      "type": "text",
+      "description": {
+        "es": "El tema, en pocas palabras.",
+        "en": "The topic, in a few words."
+      }
+    },
+    "children": {
+      "type": "children",
+      "required": true,
+      "description": {
+        "es": "Las piezas que van dentro.",
+        "en": "The pieces inside."
+      }
+    }
+  },
+  "composition": {
+    "allowedParents": [
+      "Column",
+      "Row"
+    ]
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando hay dos o más temas en la misma vista.",
+        "en": "When a view holds two or more topics."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para separar una sola idea del resto.",
+          "en": "To set a single idea apart."
+        },
+        "instead": "Column"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Con título, es una región con nombre.",
+      "en": "With a title, it is a named region."
+    }
+  ],
+  "example": {
+    "title": {
+      "es": "Estación Mercado",
+      "en": "Market station"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Link",
+  "group": "content",
+  "agent": false,
+  "purpose": {
+    "es": "Lleva a otro lugar.",
+    "en": "Goes somewhere else."
+  },
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "A dónde lleva.",
+        "en": "Where it goes."
+      }
+    },
+    "href": {
+      "type": "string",
+      "required": true,
+      "description": {
+        "es": "La dirección.",
+        "en": "The address."
+      }
+    },
+    "external": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "Abre otro sitio y lo avisa.",
+        "en": "Opens another site and says so."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Para ir a una página.",
+        "en": "To go to a page."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para hacer algo en esta página.",
+          "en": "To do something on this page."
+        },
+        "instead": "Button"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Subrayado siempre; si sale del sitio, lo dice.",
+      "en": "Always underlined; if it leaves the site, it says so."
+    }
+  ],
+  "example": {
+    "label": {
+      "es": "Ver el informe",
+      "en": "See the report"
+    },
+    "href": "#"
+  }
+}

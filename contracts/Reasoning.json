@@ -1,0 +1,64 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Reasoning",
+  "group": "conversation",
+  "agent": false,
+  "purpose": {
+    "es": "Qué consultó el agente para responder.",
+    "en": "What the agent consulted to answer."
+  },
+  "props": {
+    "steps": {
+      "type": "list",
+      "ts": "{ id: string; text: string; source?: string }[]",
+      "required": true,
+      "description": {
+        "es": "Los pasos reales, en orden.",
+        "en": "The real steps, in order."
+      }
+    },
+    "running": {
+      "type": "boolean",
+      "default": false,
+      "description": {
+        "es": "Todavía trabaja.",
+        "en": "Still working."
+      }
+    },
+    "seconds": {
+      "type": "number",
+      "description": {
+        "es": "Cuánto tardó.",
+        "en": "How long it took."
+      }
+    }
+  },
+  "states": [
+    "running",
+    "done",
+    "open"
+  ],
+  "criteria": {
+    "use": [
+      {
+        "es": "Cuando saber qué se consultó cambia la confianza.",
+        "en": "When knowing what was consulted changes trust."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para una espera sin pasos.",
+          "en": "For a wait with no steps."
+        },
+        "instead": "ThinkingIndicator"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Se pliega solo al terminar, salvo que ya lo hayas tocado.",
+      "en": "Folds itself when done, unless you have already touched it."
+    }
+  ]
+}

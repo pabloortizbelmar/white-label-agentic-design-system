@@ -1,0 +1,286 @@
+/* Generado por scripts/build.mjs desde tokens/. No se edita a mano. */
+
+:root {
+  --wl-palette-brand-100: #E4EDFF;
+  --wl-palette-brand-200: #C6DAFE;
+  --wl-palette-brand-300: #9DBEFB;
+  --wl-palette-brand-400: #749EEA;
+  --wl-palette-brand-500: #527ED0;
+  --wl-palette-brand-600: #3C66B6;
+  --wl-palette-brand-700: #294F98;
+  --wl-palette-brand-800: #1A366D;
+  --wl-palette-brand-900: #102349;
+  --wl-palette-neutral-0: #FFFFFF;
+  --wl-palette-neutral-50: #F4F6FA;
+  --wl-palette-neutral-100: #E9EBEF;
+  --wl-palette-neutral-200: #D7D9DC;
+  --wl-palette-neutral-300: #B9BABE;
+  --wl-palette-neutral-400: #9A9B9E;
+  --wl-palette-neutral-500: #77797C;
+  --wl-palette-neutral-600: #5B5C5F;
+  --wl-palette-neutral-700: #404144;
+  --wl-palette-neutral-800: #2B2D2F;
+  --wl-palette-neutral-900: #1D1E20;
+  --wl-palette-neutral-950: #111315;
+  --wl-palette-success-100: #E0F2E6;
+  --wl-palette-success-300: #9BD3B2;
+  --wl-palette-success-700: #0E653F;
+  --wl-palette-success-900: #153524;
+  --wl-palette-warning-100: #F7EBDB;
+  --wl-palette-warning-300: #E1BE8E;
+  --wl-palette-warning-700: #734C02;
+  --wl-palette-warning-900: #3C2A0E;
+  --wl-palette-error-100: #FEE7E4;
+  --wl-palette-error-300: #FEABA1;
+  --wl-palette-error-700: #9B1F1D;
+  --wl-palette-error-900: #4F1A17;
+  --wl-font-family-text: "Hanken Grotesk", system-ui, sans-serif;
+  --wl-font-family-title: "Hanken Grotesk", system-ui, sans-serif;
+  --wl-font-weight-regular: 400;
+  --wl-font-weight-medium: 500;
+  --wl-font-weight-strong: 600;
+  --wl-font-size-caption: 0.8125rem;
+  --wl-font-size-body: 0.9375rem;
+  --wl-font-size-lead: 1.125rem;
+  --wl-font-size-title: 1.5rem;
+  --wl-font-size-display: 2.125rem;
+  --wl-font-line-tight: 1.2;
+  --wl-font-line-text: 1.5;
+  --wl-space-xs: 0.25rem;
+  --wl-space-sm: 0.5rem;
+  --wl-space-md: 1rem;
+  --wl-space-lg: 1.5rem;
+  --wl-space-xl: 2.5rem;
+  --wl-radius-control: 12px;
+  --wl-radius-card: 20px;
+  --wl-radius-pill: 999px;
+  --wl-size-control-sm: 36px;
+  --wl-size-control-md: 44px;
+  --wl-size-control-lg: 52px;
+  --wl-duration-120: 120ms;
+  --wl-duration-160: 160ms;
+  --wl-duration-240: 240ms;
+  --wl-duration-320: 320ms;
+  --wl-duration-1600: 1600ms;
+  --wl-ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --wl-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --wl-motion-feedback: var(--wl-duration-120) var(--wl-ease-out);
+  --wl-motion-enter: var(--wl-duration-240) var(--wl-ease-out);
+  --wl-motion-exit: var(--wl-duration-160) var(--wl-ease-in);
+  --wl-motion-overlay: var(--wl-duration-320) var(--wl-ease-out);
+  --wl-motion-wait: var(--wl-duration-1600) var(--wl-ease-out);
+}
+
+/* Marcas: solo reemplazan primitivos. "base" vuelve a la marca de partida dentro de otra. */
+[data-wl-brand="base"] {
+  --wl-palette-brand-100: #E4EDFF;
+  --wl-palette-brand-200: #C6DAFE;
+  --wl-palette-brand-300: #9DBEFB;
+  --wl-palette-brand-400: #749EEA;
+  --wl-palette-brand-500: #527ED0;
+  --wl-palette-brand-600: #3C66B6;
+  --wl-palette-brand-700: #294F98;
+  --wl-palette-brand-800: #1A366D;
+  --wl-palette-brand-900: #102349;
+  --wl-palette-neutral-0: #FFFFFF;
+  --wl-palette-neutral-50: #F4F6FA;
+  --wl-palette-neutral-100: #E9EBEF;
+  --wl-palette-neutral-200: #D7D9DC;
+  --wl-palette-neutral-300: #B9BABE;
+  --wl-palette-neutral-400: #9A9B9E;
+  --wl-palette-neutral-500: #77797C;
+  --wl-palette-neutral-600: #5B5C5F;
+  --wl-palette-neutral-700: #404144;
+  --wl-palette-neutral-800: #2B2D2F;
+  --wl-palette-neutral-900: #1D1E20;
+  --wl-palette-neutral-950: #111315;
+  --wl-palette-success-100: #E0F2E6;
+  --wl-palette-success-300: #9BD3B2;
+  --wl-palette-success-700: #0E653F;
+  --wl-palette-success-900: #153524;
+  --wl-palette-warning-100: #F7EBDB;
+  --wl-palette-warning-300: #E1BE8E;
+  --wl-palette-warning-700: #734C02;
+  --wl-palette-warning-900: #3C2A0E;
+  --wl-palette-error-100: #FEE7E4;
+  --wl-palette-error-300: #FEABA1;
+  --wl-palette-error-700: #9B1F1D;
+  --wl-palette-error-900: #4F1A17;
+  --wl-font-family-text: "Hanken Grotesk", system-ui, sans-serif;
+  --wl-font-family-title: "Hanken Grotesk", system-ui, sans-serif;
+  --wl-font-weight-regular: 400;
+  --wl-font-weight-medium: 500;
+  --wl-font-weight-strong: 600;
+  --wl-font-size-caption: 0.8125rem;
+  --wl-font-size-body: 0.9375rem;
+  --wl-font-size-lead: 1.125rem;
+  --wl-font-size-title: 1.5rem;
+  --wl-font-size-display: 2.125rem;
+  --wl-font-line-tight: 1.2;
+  --wl-font-line-text: 1.5;
+  --wl-space-xs: 0.25rem;
+  --wl-space-sm: 0.5rem;
+  --wl-space-md: 1rem;
+  --wl-space-lg: 1.5rem;
+  --wl-space-xl: 2.5rem;
+  --wl-radius-control: 12px;
+  --wl-radius-card: 20px;
+  --wl-radius-pill: 999px;
+  --wl-size-control-sm: 36px;
+  --wl-size-control-md: 44px;
+  --wl-size-control-lg: 52px;
+  --wl-duration-120: 120ms;
+  --wl-duration-160: 160ms;
+  --wl-duration-240: 240ms;
+  --wl-duration-320: 320ms;
+  --wl-duration-1600: 1600ms;
+  --wl-ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --wl-ease-in: cubic-bezier(0.4, 0, 1, 1);
+}
+
+[data-wl-brand="moss"] {
+  --wl-palette-brand-100: #E0F2E7;
+  --wl-palette-brand-200: #C3E2CF;
+  --wl-palette-brand-300: #9ACBAE;
+  --wl-palette-brand-400: #6FAF8A;
+  --wl-palette-brand-500: #49916A;
+  --wl-palette-brand-600: #307954;
+  --wl-palette-brand-700: #19613F;
+  --wl-palette-brand-800: #0E442B;
+  --wl-palette-brand-900: #092D1B;
+  --wl-palette-neutral-0: #FFFFFF;
+  --wl-palette-neutral-50: #F2F8F3;
+  --wl-palette-neutral-100: #E7EDE8;
+  --wl-palette-neutral-200: #D5DBD6;
+  --wl-palette-neutral-300: #B7BCB7;
+  --wl-palette-neutral-400: #989D98;
+  --wl-palette-neutral-500: #757A76;
+  --wl-palette-neutral-600: #595E5A;
+  --wl-palette-neutral-700: #3E423F;
+  --wl-palette-neutral-800: #2A2E2A;
+  --wl-palette-neutral-900: #1B1F1C;
+  --wl-palette-neutral-950: #101411;
+  --wl-font-family-text: ui-rounded, "SF Pro Rounded", "Hanken Grotesk", system-ui, sans-serif;
+  --wl-font-family-title: ui-rounded, "SF Pro Rounded", "Hanken Grotesk", system-ui, sans-serif;
+  --wl-radius-control: 22px;
+  --wl-radius-card: 28px;
+}
+
+[data-wl-brand="plum"] {
+  --wl-palette-brand-100: #FEE5F2;
+  --wl-palette-brand-200: #F7CAE2;
+  --wl-palette-brand-300: #E9A6CB;
+  --wl-palette-brand-400: #D280AF;
+  --wl-palette-brand-500: #B55D92;
+  --wl-palette-brand-600: #9B467A;
+  --wl-palette-brand-700: #7F3162;
+  --wl-palette-brand-800: #5B2045;
+  --wl-palette-brand-900: #3C142D;
+  --wl-palette-neutral-0: #FFFFFF;
+  --wl-palette-neutral-50: #FAF4F8;
+  --wl-palette-neutral-100: #EFE9ED;
+  --wl-palette-neutral-200: #DCD7DA;
+  --wl-palette-neutral-300: #BEB9BC;
+  --wl-palette-neutral-400: #9E9A9D;
+  --wl-palette-neutral-500: #7C777A;
+  --wl-palette-neutral-600: #5F5B5D;
+  --wl-palette-neutral-700: #444042;
+  --wl-palette-neutral-800: #2F2B2E;
+  --wl-palette-neutral-900: #201D1F;
+  --wl-palette-neutral-950: #151114;
+  --wl-font-family-title: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --wl-radius-control: 4px;
+  --wl-radius-card: 6px;
+  --wl-radius-pill: 6px;
+}
+
+/* Roles en claro. Se repiten donde cambia la marca o el modo para que se recalculen ahí. */
+:root,
+[data-wl-brand],
+[data-wl-mode="light"] {
+  color-scheme: light;
+  --wl-surface-page: var(--wl-palette-neutral-50);
+  --wl-surface-card: var(--wl-palette-neutral-0);
+  --wl-surface-soft: var(--wl-palette-neutral-100);
+  --wl-text-primary: var(--wl-palette-neutral-900);
+  --wl-text-secondary: var(--wl-palette-neutral-600);
+  --wl-text-on-brand: var(--wl-palette-neutral-0);
+  --wl-text-on-danger: var(--wl-palette-neutral-0);
+  --wl-line-soft: var(--wl-palette-neutral-200);
+  --wl-line-control: var(--wl-palette-neutral-500);
+  --wl-brand-solid: var(--wl-palette-brand-700);
+  --wl-brand-hover: var(--wl-palette-brand-800);
+  --wl-brand-soft: var(--wl-palette-brand-100);
+  --wl-brand-on-soft: var(--wl-palette-brand-800);
+  --wl-success-text: var(--wl-palette-success-700);
+  --wl-success-soft: var(--wl-palette-success-100);
+  --wl-warning-text: var(--wl-palette-warning-700);
+  --wl-warning-soft: var(--wl-palette-warning-100);
+  --wl-error-text: var(--wl-palette-error-700);
+  --wl-error-soft: var(--wl-palette-error-100);
+  --wl-focus: var(--wl-palette-brand-600);
+}
+
+/* Roles en oscuro. */
+[data-wl-mode="dark"],
+[data-wl-mode="dark"] [data-wl-brand]:not([data-wl-mode]) {
+  color-scheme: dark;
+  --wl-surface-page: var(--wl-palette-neutral-950);
+  --wl-surface-card: var(--wl-palette-neutral-900);
+  --wl-surface-soft: var(--wl-palette-neutral-800);
+  --wl-text-primary: var(--wl-palette-neutral-50);
+  --wl-text-secondary: var(--wl-palette-neutral-300);
+  --wl-text-on-brand: var(--wl-palette-neutral-950);
+  --wl-text-on-danger: var(--wl-palette-neutral-950);
+  --wl-line-soft: var(--wl-palette-neutral-700);
+  --wl-line-control: var(--wl-palette-neutral-400);
+  --wl-brand-solid: var(--wl-palette-brand-300);
+  --wl-brand-hover: var(--wl-palette-brand-200);
+  --wl-brand-soft: var(--wl-palette-brand-900);
+  --wl-brand-on-soft: var(--wl-palette-brand-200);
+  --wl-success-text: var(--wl-palette-success-300);
+  --wl-success-soft: var(--wl-palette-success-900);
+  --wl-warning-text: var(--wl-palette-warning-300);
+  --wl-warning-soft: var(--wl-palette-warning-900);
+  --wl-error-text: var(--wl-palette-error-300);
+  --wl-error-soft: var(--wl-palette-error-900);
+  --wl-focus: var(--wl-palette-brand-300);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-wl-mode]),
+  :root:not([data-wl-mode]) [data-wl-brand]:not([data-wl-mode]) {
+    color-scheme: dark;
+    --wl-surface-page: var(--wl-palette-neutral-950);
+    --wl-surface-card: var(--wl-palette-neutral-900);
+    --wl-surface-soft: var(--wl-palette-neutral-800);
+    --wl-text-primary: var(--wl-palette-neutral-50);
+    --wl-text-secondary: var(--wl-palette-neutral-300);
+    --wl-text-on-brand: var(--wl-palette-neutral-950);
+    --wl-text-on-danger: var(--wl-palette-neutral-950);
+    --wl-line-soft: var(--wl-palette-neutral-700);
+    --wl-line-control: var(--wl-palette-neutral-400);
+    --wl-brand-solid: var(--wl-palette-brand-300);
+    --wl-brand-hover: var(--wl-palette-brand-200);
+    --wl-brand-soft: var(--wl-palette-brand-900);
+    --wl-brand-on-soft: var(--wl-palette-brand-200);
+    --wl-success-text: var(--wl-palette-success-300);
+    --wl-success-soft: var(--wl-palette-success-900);
+    --wl-warning-text: var(--wl-palette-warning-300);
+    --wl-warning-soft: var(--wl-palette-warning-900);
+    --wl-error-text: var(--wl-palette-error-300);
+    --wl-error-soft: var(--wl-palette-error-900);
+    --wl-focus: var(--wl-palette-brand-300);
+  }
+}
+
+/* Quien pide menos movimiento recibe los cambios sin viaje. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --wl-motion-feedback: 0ms linear;
+    --wl-motion-enter: 0ms linear;
+    --wl-motion-exit: 0ms linear;
+    --wl-motion-overlay: 0ms linear;
+    --wl-motion-wait: 0ms linear;
+  }
+}

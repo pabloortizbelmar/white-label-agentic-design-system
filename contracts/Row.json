@@ -1,0 +1,57 @@
+{
+  "$schema": "../contract.schema.json",
+  "name": "Row",
+  "group": "layout",
+  "agent": true,
+  "purpose": {
+    "es": "Pone piezas lado a lado; en pantallas angostas pasa a columna.",
+    "en": "Places pieces side by side; on narrow screens it becomes a column."
+  },
+  "a2ui": "Row",
+  "props": {
+    "children": {
+      "type": "children",
+      "required": true,
+      "description": {
+        "es": "Las piezas que van dentro.",
+        "en": "The pieces inside."
+      }
+    },
+    "spacing": {
+      "type": "enum",
+      "values": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "default": "md",
+      "description": {
+        "es": "Aire entre las piezas.",
+        "en": "Space between pieces."
+      }
+    }
+  },
+  "criteria": {
+    "use": [
+      {
+        "es": "Para dos o tres piezas del mismo peso.",
+        "en": "For two or three pieces of equal weight."
+      }
+    ],
+    "avoid": [
+      {
+        "when": {
+          "es": "Para una fila de cifras.",
+          "en": "For a row of figures."
+        },
+        "instead": "KpiStrip"
+      }
+    ]
+  },
+  "accessibility": [
+    {
+      "es": "Al angostarse conserva el orden de lectura.",
+      "en": "Keeps reading order when it narrows."
+    }
+  ]
+}
