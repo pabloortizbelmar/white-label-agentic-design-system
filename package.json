@@ -1,6 +1,6 @@
 {
   "name": "white-label-agentic-design-system",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "description": "React pieces, tokens and a catalog so an agent can compose interface.",
   "license": "MIT",

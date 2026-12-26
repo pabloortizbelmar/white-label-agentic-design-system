@@ -36,8 +36,7 @@
 .wl-divider { height: 1px; background: var(--wl-line-soft); }
 
 /* ---- Acciones ---- */
-.wl-button, .wl-icon-button, .wl-followup, .wl-toast-action, .wl-reasoning-toggle, .wl-cited-end { white-space: nowrap; }
-.wl-cite {
+.wl-button, .wl-icon-button, .wl-followup, .wl-toast-action, .wl-reasoning-toggle, .wl-cite {
   border: 0; cursor: pointer; font: var(--wl-font-weight-medium) var(--wl-font-size-body) / var(--wl-font-line-tight) var(--wl-font-family-text);
   transition: background-color var(--wl-motion-feedback), color var(--wl-motion-feedback), scale var(--wl-motion-feedback);
 }
@@ -199,6 +198,7 @@
 /* Texto que llega y texto con fuentes */
 .wl-stream { white-space: pre-wrap; overflow-wrap: anywhere; }
 .wl-caret { display: inline-block; width: 2px; height: 1em; margin-left: 2px; vertical-align: -0.125em; background: var(--wl-brand-solid); animation: wl-breathe var(--wl-motion-wait) infinite alternate; }
+.wl-cited-end { white-space: nowrap; }
 .wl-cited-part { border-radius: 2px; transition: background-color var(--wl-motion-feedback); }
 .wl-cited-part[data-active] { background: var(--wl-brand-soft); color: var(--wl-brand-on-soft); }
 .wl-cite { position: relative; min-width: 1.5rem; height: 1.5rem; margin-left: var(--wl-space-xs); padding: 0 var(--wl-space-xs); border-radius: var(--wl-radius-pill); background: var(--wl-surface-soft); color: var(--wl-text-primary); font-size: var(--wl-font-size-caption); line-height: 1; font-variant-numeric: tabular-nums; }
